@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Generic facilities/building icon -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M10,25 L110,25 L110,65 L10,65 Z" />
+    
+    <!-- Roof -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M5,25 L60,10 L115,25 Z" />
+    
+    <!-- Windows -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,35 L35,35 L35,45 L20,45 Z M45,35 L60,35 L60,45 L45,45 Z M70,35 L85,35 L85,45 L70,45 Z M90,35 L105,35 L105,45 L90,45 Z" />
+    
+    <!-- Door -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50 L70,50 L70,65 L50,65 Z" />
+    
+</vector>

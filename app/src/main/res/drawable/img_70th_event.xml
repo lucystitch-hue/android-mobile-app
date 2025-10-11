@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Generic event celebration icon -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M20,25 L100,25 C105,25 110,30 110,35 L110,55 C110,60 105,65 100,65 L20,65 C15,65 10,60 10,55 L10,35 C10,30 15,25 20,25 Z" />
+    
+    <!-- Celebration elements -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M30,35 L35,45 L25,45 Z M45,35 L50,45 L40,45 Z M60,35 L65,45 L55,45 Z M75,35 L80,45 L70,45 Z M90,35 L95,45 L85,45 Z" />
+    
+    <!-- Anniversary number placeholder -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,40 L70,40 L70,50 L50,50 Z" />
+    
+    <!-- Confetti -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M25,20 L27,22 L25,24 L23,22 Z M35,18 L37,20 L35,22 L33,20 Z M45,15 L47,17 L45,19 L43,17 Z" />
+    
+</vector>

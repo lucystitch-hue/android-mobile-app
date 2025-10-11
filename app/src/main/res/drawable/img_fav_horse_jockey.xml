@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Background card -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M10,10 L110,10 C115,10 120,15 120,20 L120,60 C120,65 115,70 110,70 L10,70 C5,70 0,65 0,60 L0,20 C0,15 5,10 10,10 Z" />
+    
+    <!-- Horse silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,25 Q35,20 45,25 Q50,30 45,35 L50,40 Q55,45 50,50 L45,55 Q40,60 35,55 L30,50 Q25,45 30,40 L25,35 Q20,30 25,25 Z" />
+    
+    <!-- Jockey -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M40,20 C42,20 44,22 44,24 C44,26 42,28 40,28 C38,28 36,26 36,24 C36,22 38,20 40,20 Z" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M38,28 L42,28 L42,35 L38,35 Z" />
+    
+    <!-- Heart/favorite icon -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M70,25 C72,23 75,23 77,25 C79,23 82,23 84,25 C86,27 86,30 84,32 L77,39 L70,32 C68,30 68,27 70,25 Z" />
+    
+    <!-- Star rating -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M90,30 L92,36 L98,36 L93,40 L95,46 L90,42 L85,46 L87,40 L82,36 L88,36 Z" />
+    
+    <!-- Text placeholder -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,55 L105,55 L105,60 L15,60 Z" />
+    
+</vector>

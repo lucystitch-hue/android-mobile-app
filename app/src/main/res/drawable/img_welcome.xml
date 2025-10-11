@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Generic welcome banner -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M10,20 L110,20 C115,20 120,25 120,30 L120,50 C120,55 115,60 110,60 L10,60 C5,60 0,55 0,50 L0,30 C0,25 5,20 10,20 Z" />
+    
+    <!-- Welcome text placeholder -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,30 L50,30 L50,35 L20,35 Z M20,40 L70,40 L70,45 L20,45 Z M75,35 L100,35 L100,50 L75,50 Z" />
+    
+    <!-- Decorative elements -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M15,15 L20,20 L15,25 L10,20 Z M105,15 L110,20 L105,25 L100,20 Z" />
+    
+</vector>

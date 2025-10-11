@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:id="@+id/llTitle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/grey_background"
+        android:gravity="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/register_member_title"
+            android:textColor="@color/text_primary_color"
+            android:textAlignment="center"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margin_40dp"
+        android:layout_marginTop="@dimen/margin_16dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llTitle">
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.1"
+            android:text="@string/num_register"
+            android:textColor="@color/colorPrimary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </LinearLayout>
+
+    <com.imt.test.common.ui.EditTextNoAutoFill
+        android:id="@+id/edtRegisterNumber"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_text_field"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_textbox"
+        android:elevation="@dimen/elevation_text_field"
+        android:ems="10"
+        android:hint="@string/rule_of_num_register"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        android:maxLength="8"
+        android:paddingHorizontal="@dimen/padding_15dp"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ll1"
+        tools:ignore="LabelFor,TextFields" />
+
+    <LinearLayout
+        android:id="@+id/ll2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margin_40dp"
+        android:layout_marginTop="@dimen/margin_10dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtRegisterNumber">
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.1"
+            android:text="@string/id_num"
+            android:textColor="@color/colorPrimary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edtRegisterNumber" />
+
+    </LinearLayout>
+
+    <com.imt.test.common.ui.EditTextNoAutoFill
+        android:id="@+id/edtIdNum"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_text_field"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="@dimen/margin_10dp"
+        android:background="@drawable/bg_textbox"
+        android:elevation="@dimen/elevation_text_field"
+        android:ems="10"
+        android:hint="@string/rule_of_id_num"
+        android:inputType="number"
+        android:maxLength="4"
+        android:paddingHorizontal="@dimen/padding_15dp"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.283"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ll2" />
+
+    <LinearLayout
+        android:id="@+id/ll3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margin_40dp"
+        android:layout_marginTop="@dimen/margin_10dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtIdNum">
+
+        <TextView
+            android:id="@+id/textView11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.1"
+            android:text="@string/p_ars_num"
+            android:textColor="@color/colorPrimary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edtIdNumber" />
+
+    </LinearLayout>
+
+    <com.imt.test.common.ui.EditTextNoAutoFill
+        android:id="@+id/edtParsNum"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_text_field"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_textbox"
+        android:elevation="@dimen/elevation_text_field"
+        android:ems="10"
+        android:hint="@string/rule_of_p_ars_num"
+        android:inputType="number"
+        android:maxLength="4"
+        android:paddingHorizontal="@dimen/padding_15dp"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ll3" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_button"
+        android:layout_marginHorizontal="@dimen/margin_40dp"
+        android:layout_marginTop="@dimen/margin_40dp"
+        android:backgroundTint="@color/dark_orange"
+        android:gravity="center"
+        android:letterSpacing="0.1"
+        android:text="@string/register"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtParsNum" />
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_button"
+        android:layout_marginHorizontal="@dimen/margin_40dp"
+        android:layout_marginTop="5dp"
+        android:backgroundTint="@color/white"
+        android:gravity="center"
+        android:letterSpacing="0.1"
+        android:text="@string/remove"
+        android:textColor="@color/dark_orange"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvError"
+        app:strokeColor="@color/dark_orange"
+        app:strokeWidth="2dp"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/tvError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:letterSpacing="0.1"
+        android:text="@string/text_error_blank_input"
+        android:textColor="@color/bg_type_red"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_unknownSubNo"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/tv_unknownSubNo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?android:attr/selectableItemBackgroundBorderless"
+        android:text="@string/unknown_sub_num"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary_color"
+        app:layout_constraintEnd_toEndOf="@+id/btnRegister"
+        app:layout_constraintStart_toStartOf="@+id/btnRegister"
+        app:layout_constraintTop_toBottomOf="@+id/btnRegister" />
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator_registerMember"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:elevation="4dp"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" tools:visibility="visible"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

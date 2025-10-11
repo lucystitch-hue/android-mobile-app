@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Generic web/blog placeholder -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M10,10 L110,10 C115,10 120,15 120,20 L120,60 C120,65 115,70 110,70 L10,70 C5,70 0,65 0,60 L0,20 C0,15 5,10 10,10 Z" />
+    
+    <!-- Browser window -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M5,20 L115,20 L115,65 L5,65 Z" />
+    
+    <!-- URL bar -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M10,25 L110,25 L110,35 L10,35 Z" />
+    
+    <!-- Content placeholder -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M15,40 L105,40 L105,45 L15,45 Z M15,50 L85,50 L85,55 L15,55 Z M15,60 L95,60 L95,65 L15,65 Z" />
+    
+    <!-- Generic icon -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M85,45 C90,45 95,50 95,55 C95,60 90,65 85,65 C80,65 75,60 75,55 C75,50 80,45 85,45 Z" />
+    
+</vector>

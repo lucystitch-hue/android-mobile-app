@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+    
+    <!-- User guide page 3 background -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M20,20 L180,20 C185,20 190,25 190,30 L190,270 C190,275 185,280 180,280 L20,280 C15,280 10,275 10,270 L10,30 C10,25 15,20 20,20 Z" />
+    
+    <!-- Header -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M20,20 L180,20 C185,20 190,25 190,30 L190,50 L10,50 L10,30 C10,25 15,20 20,20 Z" />
+    
+    <!-- Title text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30 L170,30 L170,40 L30,40 Z" />
+    
+    <!-- Results interface mockup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,70 L170,70 L170,140 L30,140 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M35,75 L165,75 L165,85 L35,85 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,78 L160,78 L160,82 L40,82 Z" />
+    
+    <!-- Winning numbers -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M40,95 L60,95 L60,115 L40,115 Z M70,95 L90,95 L90,115 L70,115 Z M100,95 L120,95 L120,115 L100,115 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,102 L53,102 L53,108 L47,108 Z M77,102 L83,102 L83,108 L77,108 Z M107,102 L113,102 L113,108 L107,108 Z" />
+    
+    <!-- Prize information -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M35,125 L165,125 L165,135 L35,135 Z" />
+    
+    <!-- Summary section -->
+    <path
+        android:fillColor="#666666"
+        android:pathData="M30,160 L170,160 L170,165 L30,165 Z M30,170 L140,170 L140,175 L30,175 Z M30,180 L150,180 L150,185 L30,185 Z M30,190 L120,190 L120,195 L30,195 Z" />
+    
+    <!-- Congratulations icon -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,210 C110,210 120,220 120,230 C120,240 110,250 100,250 C90,250 80,240 80,230 C80,220 90,210 100,210 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,225 L98,230 L105,220" />
+    
+    <!-- Navigation dots -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M85,260 C87,260 89,262 89,264 C89,266 87,268 85,268 C83,268 81,266 81,264 C81,262 83,260 85,260 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M100,260 C102,260 104,262 104,264 C104,266 102,268 100,268 C98,268 96,266 96,264 C96,262 98,260 100,260 Z" />
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M115,260 C117,260 119,262 119,264 C119,266 117,268 115,268 C113,268 111,266 111,264 C111,262 113,260 115,260 Z" />
+    
+</vector>

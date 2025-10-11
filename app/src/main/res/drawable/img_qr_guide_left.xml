@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="200dp"
+    android:viewportWidth="150"
+    android:viewportHeight="200">
+    
+    <!-- Phone outline -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M40,20 L110,20 C115,20 120,25 120,30 L120,170 C120,175 115,180 110,180 L40,180 C35,180 30,175 30,170 L30,30 C30,25 35,20 40,20 Z" />
+    
+    <!-- Screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,30 L115,30 L115,170 L35,170 Z" />
+    
+    <!-- QR Code guide content -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M45,40 L105,40 L105,100 L45,100 Z" />
+    
+    <!-- QR Code pattern -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M50,45 L60,45 L60,55 L50,55 Z M65,45 L70,45 L70,50 L65,50 Z M75,45 L85,45 L85,55 L75,55 Z M90,45 L100,45 L100,55 L90,55 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M50,60 L55,60 L55,65 L50,65 Z M60,60 L70,60 L70,70 L60,70 Z M75,60 L80,60 L80,65 L75,65 Z M85,60 L100,60 L100,70 L85,70 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M50,75 L60,75 L60,85 L50,85 Z M65,75 L70,75 L70,80 L65,80 Z M75,75 L85,75 L85,85 L75,85 Z M90,75 L100,75 L100,85 L90,85 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M50,90 L55,90 L55,95 L50,95 Z M60,90 L70,90 L70,95 L60,95 Z M75,90 L100,90 L100,95 L75,95 Z" />
+    
+    <!-- Instructions text -->
+    <path
+        android:fillColor="#666666"
+        android:pathData="M45,110 L105,110 L105,115 L45,115 Z M45,120 L95,120 L95,125 L45,125 Z M45,130 L100,130 L100,135 L45,135 Z" />
+    
+    <!-- Arrow pointing to QR -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M10,70 L25,75 L10,80 Z M25,72 L35,72 L35,78 L25,78 Z" />
+    
+</vector>

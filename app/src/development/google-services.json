@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316183739292",
+    "project_id": "imt-horseracing-app",
+    "storage_bucket": "imt-horseracing-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316183739292:android:738c03e1c8566f265ca659",
+        "android_client_info": {
+          "package_name": "com.imt.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrs3KDCIQVywHtrErp-o9sNzPrYO3YvYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

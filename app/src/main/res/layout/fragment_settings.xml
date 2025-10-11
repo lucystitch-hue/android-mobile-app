@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/llTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/grey_background"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/notification_setting_title"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/spacing_line_5sp"
+            android:paddingBottom="4dp"
+            android:text="@string/settings_title_header"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/sv_settings"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/llTitle">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white">
+            <!-- Race Notice -->
+            <TextView
+                android:id="@+id/switch_masterRaceNotice"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:text="@string/race_notice"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/switch_raceCancellation"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView87"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="50dp"
+                android:gravity="center_vertical"
+                android:text="@string/race_cancellation"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceCancellation"
+                app:layout_constraintEnd_toStartOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceCancellation" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceCancellation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="40dp"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@+id/switch_raceExclusion"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/switch_masterRaceNotice"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/race_exclusion"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceExclusion"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceExclusion" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceExclusion"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@+id/switch_raceChangeJockey"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@+id/switch_raceCancellation"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/race_jockey_change"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceChangeJockey"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintEnd_toStartOf="@+id/switch_raceChangeJockey"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceChangeJockey" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceChangeJockey"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@+id/switch_raceTimeChange"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@+id/switch_raceExclusion"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/race_departure_time_change"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceTimeChange"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintEnd_toStartOf="@+id/switch_raceChangeJockey"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceTimeChange" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceTimeChange"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_raceStatusChange"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@+id/switch_raceChangeJockey"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/race_status_change"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceStatusChange"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceStatusChange" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceStatusChange"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_raceWeatherChange"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_raceTimeChange"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/race_weather_change"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceWeatherChange"
+                app:layout_constraintEnd_toStartOf="@+id/switch_raceChangeJockey"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceWeatherChange" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceWeatherChange"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_raceHorseWeight"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_raceStatusChange"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/information_race_horse_weight"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceHorseWeight"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceHorseWeight" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceHorseWeight"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_raceRefund"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_raceWeatherChange"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/race_refund"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceRefund"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceRefund" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceRefund"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/view_spacer2"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_raceHorseWeight"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <View
+                android:id="@+id/view_spacer2"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:background="#f7f7f7"
+                app:layout_constraintBottom_toTopOf="@id/switch_masterRegistrationHorse"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/switch_raceRefund" />
+
+            <!-- Special registration of horses-->
+            <TextView
+                android:id="@+id/switch_masterRegistrationHorse"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:checked="true"
+                android:text="@string/information_horse_notice"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_registrationSpecialConfirm"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/view_spacer2"
+                app:layout_constraintVertical_chainStyle="packed"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/information_race_registered_horse"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_registrationSpecialConfirm"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_registrationSpecialConfirm" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_registrationSpecialConfirm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_registrationRaceConfirm"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_masterRegistrationHorse"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/information_race_runners"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_registrationRaceConfirm"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_registrationRaceConfirm" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_registrationRaceConfirm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_registrationFrameOrder"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_registrationSpecialConfirm"
+                app:layout_constraintVertical_chainStyle="packed"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/information_frame_order"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_registrationFrameOrder"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_registrationFrameOrder" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_registrationFrameOrder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_informationHighlights"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toStartOf="@+id/switch_raceCancellation"
+                app:layout_constraintTop_toBottomOf="@id/switch_registrationRaceConfirm"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/information_highlights"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_informationHighlights"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_informationHighlights" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_informationHighlights"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:checked="true"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/view_spacer3"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_registrationFrameOrder"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <View
+                android:id="@+id/view_spacer3"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:background="#f7f7f7"
+                app:layout_constraintBottom_toTopOf="@id/tv_favouriteHorseInfo"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/switch_informationHighlights"
+                app:trackDecoration="@null" />
+            <!--            -->
+            <TextView
+                android:id="@+id/tv_favouriteHorseInfo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:checked="true"
+                android:text="@string/text_notif_horse_info"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_specialRaceRegistrationInfo"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/view_spacer3"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/notif_special_race_registration_info"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_specialRaceRegistrationInfo"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_specialRaceRegistrationInfo" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_specialRaceRegistrationInfo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@+id/switch_confirmedRaceInfo"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/tv_favouriteHorseInfo"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/notif_confirmed_race_condition"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_confirmedRaceInfo"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_confirmedRaceInfo" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_confirmedRaceInfo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@+id/switch_raceResultInfo"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_specialRaceRegistrationInfo"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/notif_race_result_info"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_raceResultInfo"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_raceResultInfo" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_raceResultInfo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@+id/view_spacer6"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/switch_confirmedRaceInfo"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <View
+                android:id="@+id/view_spacer6"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:background="#f7f7f7"
+                app:layout_constraintBottom_toTopOf="@+id/tv_favouriteJockeyInfo"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/switch_raceResultInfo"
+                app:trackDecoration="@null" />
+            <!--            -->
+            <TextView
+                android:id="@+id/tv_favouriteJockeyInfo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:checked="true"
+                android:text="@string/notif_fav_jockey_info"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_favouriteJockeyInfo"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/view_spacer6"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/notif_this_week_horse_riding"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_favouriteJockeyInfo"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_favouriteJockeyInfo" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_favouriteJockeyInfo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/view_spacer5"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/tv_favouriteJockeyInfo"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <View
+                android:id="@+id/view_spacer5"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:background="#f7f7f7"
+                app:layout_constraintBottom_toTopOf="@id/tv_deals"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/switch_favouriteJockeyInfo"
+                app:trackDecoration="@null" />
+
+            <!--        -->
+            <TextView
+                android:id="@+id/tv_deals"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:checked="true"
+                android:text="@string/test_notification_settings"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/switch_deals"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/view_spacer5"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:gravity="center_vertical"
+                android:text="@string/great_deals"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/switch_deals"
+                app:layout_constraintEnd_toEndOf="@+id/textView87"
+                app:layout_constraintStart_toStartOf="@+id/textView87"
+                app:layout_constraintTop_toTopOf="@+id/switch_deals" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_deals"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="15dp"
+                android:checked="true"
+                android:thumb="@drawable/switch_ios_thumb_selector"
+                app:layout_constraintBottom_toTopOf="@id/view_spacer4"
+                app:layout_constraintEnd_toEndOf="@+id/switch_raceCancellation"
+                app:layout_constraintStart_toEndOf="@+id/textView87"
+                app:layout_constraintTop_toBottomOf="@id/tv_deals"
+                app:thumbTint="@null"
+                app:track="@drawable/switch_ios_track_selector"
+                app:trackDecoration="@null"
+                app:trackTint="@null" />
+
+            <View
+                android:id="@+id/view_spacer4"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:background="#f7f7f7"
+                app:layout_constraintBottom_toTopOf="@+id/tv_settings"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/switch_deals" />
+
+            <TextView
+                android:id="@+id/tv_settings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_6sp"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="20dp"
+                android:text="@string/settings_text"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toTopOf="@id/cl_buttonSettings"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/view_spacer4" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cl_buttonSettings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#f7f7f7"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_settings">
+
+                <Button
+                    android:id="@+id/bt_saveSettings"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:backgroundTint="@color/dark_orange"
+                    android:text="@string/change"
+                    android:textColor="@android:color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_percent="0.8" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressBar_settings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

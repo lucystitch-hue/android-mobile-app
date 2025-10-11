@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="60dp"
+    android:viewportWidth="100"
+    android:viewportHeight="60">
+    
+    <!-- Race 2 background -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M5,5 L95,5 C97,5 99,7 99,9 L99,51 C99,53 97,55 95,55 L5,55 C3,55 1,53 1,51 L1,9 C1,7 3,5 5,5 Z" />
+    
+    <!-- Number 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,15 L60,15 L60,20 L50,20 L50,25 L60,25 L60,30 L45,30 L45,35 L60,35 L60,40 L40,40 L40,35 L50,35 L50,30 L40,30 L40,25 L50,25 L50,20 L40,20 Z" />
+    
+    <!-- Horse silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,25 Q25,22 30,25 Q32,28 30,30 L33,32 Q35,35 33,37 L30,40 Q27,42 25,40 L23,37 Q21,35 23,32 L20,30 Q18,28 20,25 Z" />
+    
+    <!-- Finish position marker -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M70,25 L80,25 L80,35 L70,35 Z" />
+    
+</vector>

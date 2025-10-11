@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Training facility background -->
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M10,60 L110,60 L110,70 L10,70 Z" />
+    
+    <!-- Training track -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M20,50 L100,50 C105,50 110,55 110,60 L10,60 C10,55 15,50 20,50 Z" />
+    
+    <!-- Training horses -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M30,40 Q35,37 40,40 Q42,43 40,45 L43,47 Q45,50 43,52 L40,55 Q37,57 35,55 L33,52 Q31,50 33,47 L30,45 Q28,43 30,40 Z" />
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M60,42 Q65,39 70,42 Q72,45 70,47 L73,49 Q75,52 73,54 L70,57 Q67,59 65,57 L63,54 Q61,52 63,49 L60,47 Q58,45 60,42 Z" />
+    
+    <!-- Training obstacles -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M50,45 L55,45 L55,55 L50,55 Z M52,40 L53,40 L53,45 L52,45 Z" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M80,47 L85,47 L85,55 L80,55 Z M82,42 L83,42 L83,47 L82,47 Z" />
+    
+    <!-- Training equipment -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M15,25 L25,25 L25,45 L15,45 Z M17,20 L23,20 L23,25 L17,25 Z" />
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M95,25 L105,25 L105,45 L95,45 Z M97,20 L103,20 L103,25 L97,25 Z" />
+    
+    <!-- Sky background -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M0,0 L120,0 L120,45 L0,45 Z" />
+    
+    <!-- Clouds -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,15 C25,15 30,20 30,25 C30,20 35,15 40,15 C45,15 50,20 50,25 C50,30 45,35 40,35 L20,35 C15,35 10,30 10,25 C10,20 15,15 20,15 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,10 C85,10 90,15 90,20 C90,15 95,10 100,10 C105,10 110,15 110,20 C110,25 105,30 100,30 L80,30 C75,30 70,25 70,20 C70,15 75,10 80,10 Z" />
+    
+</vector>

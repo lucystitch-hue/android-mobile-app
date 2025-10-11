@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Horse racing icon -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M54,20 C75,20 92,37 92,58 C92,79 75,96 54,96 C33,96 16,79 16,58 C16,37 33,20 54,20 Z" />
+    
+    <!-- Horse silhouette -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M40,45 C45,42 50,45 52,50 L54,48 C56,45 58,47 60,50 L62,52 C64,54 66,56 66,60 L66,67 C66,69 64,71 62,71 L60,71 C58,71 56,69 56,67 L56,63 L54,65 C52,67 50,65 50,63 L48,61 C46,59 44,57 42,55 Z" />
+    
+    <!-- Racing track -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M30,75 L78,75 C81,75 84,78 84,81 C84,84 81,87 78,87 L30,87 C27,87 24,84 24,81 C24,78 27,75 30,75 Z" />
+    
+    <!-- Finish line flag -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,35 L70,65 M70,35 L85,42 L85,50 L70,43 M70,43 L85,50 L85,58 L70,51"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+        
+</vector>
+</vector>

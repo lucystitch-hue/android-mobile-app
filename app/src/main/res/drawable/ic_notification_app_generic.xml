@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Notification icon background -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M12,2 C13.1,2 14,2.9 14,4 C14,5.1 13.1,6 12,6 C10.9,6 10,5.1 10,4 C10,2.9 10.9,2 12,2 Z" />
+    
+    <!-- Bell shape -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M12,6 C15.1,6 17.6,8.3 17.9,11.4 L18,12 L18,17 L20,19 L4,19 L6,17 L6,12 C6,8.7 8.7,6 12,6 Z" />
+    
+    <!-- Bell clapper -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M12,20 C13.1,20 14,20.9 14,22 L10,22 C10,20.9 10.9,20 12,20 Z" />
+    
+    <!-- Horse silhouette in center -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,11 C11,10.5 12,11 12.5,12 L13,11.5 C13.5,11 14,11.5 14.5,12 L15,12.5 C15.5,13 16,13.5 16,14.5 L16,16 C16,16.5 15.5,17 15,17 L14.5,17 C14,17 13.5,16.5 13.5,16 L13.5,15 L13,15.5 C12.5,16 12,15.5 12,15 L11.5,14.5 C11,14 10.5,13.5 10.5,13 Z" />
+    
+</vector>

@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/sv_beginnerGuide"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey_background"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <ImageView
+            android:id="@+id/iv_beginnerGuideTitle"
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="5dp"
+            android:layout_marginBottom="20dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="@null"
+            android:cropToPadding="false"
+            android:scaleType="fitXY"
+            android:src="@drawable/ic_beginner_guide_bt"
+            app:layout_constraintBottom_toTopOf="@+id/textView18"
+            app:layout_constraintEnd_toStartOf="@+id/tv_beginnerGuideTitle"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:tint="@color/colorPrimary" />
+
+        <TextView
+            android:id="@+id/tv_beginnerGuideTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/beginner_guide_fragment_title"
+            android:textColor="@color/colorPrimary"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_beginnerGuideTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_beginnerGuideTitle"
+            app:layout_constraintTop_toTopOf="@+id/iv_beginnerGuideTitle" />
+
+        <TextView
+            android:id="@+id/textView18"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_title_beginner_guide"
+            android:backgroundTint="@color/bg_type_blue"
+            android:paddingVertical="5dp"
+            android:text="@string/title_result_section"
+            android:textAlignment="center"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            app:layout_constraintBottom_toTopOf="@+id/constraintLayout4"
+            app:layout_constraintEnd_toStartOf="@+id/textView19"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/iv_beginnerGuideTitle" />
+
+        <TextView
+            android:id="@+id/textView19"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_title_beginner_guide"
+            android:backgroundTint="@color/bg_type_blue"
+            android:paddingVertical="5dp"
+            android:text="@string/title_ticket_buy_online_section"
+            android:textAlignment="center"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            app:layout_constraintBottom_toTopOf="@+id/constraintLayout8"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/textView18"
+            app:layout_constraintTop_toTopOf="@+id/textView18"
+            app:layout_constraintVertical_bias="0.0"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintLayout4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_content_beginner_guide"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:elevation="2dp"
+            app:layout_constraintBottom_toTopOf="@+id/textView30"
+            app:layout_constraintEnd_toEndOf="@id/textView18"
+            app:layout_constraintStart_toStartOf="@+id/textView18"
+            app:layout_constraintTop_toBottomOf="@id/textView18">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideTicketTypes"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/bg_A_current_race"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_ticket_type"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:iconTint="@color/bg_type_blue"
+                app:layout_constraintBottom_toTopOf="@id/textView27"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView27"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="@string/title_ticket_type"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideTicketTypes"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideTicketTypes"
+                app:layout_constraintTop_toBottomOf="@id/bt_guideTicketTypes" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintLayout8"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_content_beginner_guide"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:elevation="2dp"
+            app:layout_constraintBottom_toTopOf="@+id/textView30"
+            app:layout_constraintEnd_toEndOf="@id/textView19"
+            app:layout_constraintStart_toStartOf="@+id/textView19"
+            app:layout_constraintTop_toBottomOf="@id/textView19">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideInternetPurchase"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/bg_A_current_race"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_internet_purchase"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:iconTint="@color/bg_type_blue"
+                app:layout_constraintBottom_toTopOf="@id/textView28"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView28"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="@string/bt_internet_purchase"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideInternetPurchase"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideInternetPurchase"
+                app:layout_constraintTop_toBottomOf="@id/bt_guideInternetPurchase" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/textView30"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_title_beginner_guide"
+            android:backgroundTint="@color/colorPrimary"
+            android:paddingVertical="5dp"
+            android:text="@string/title_racetracks_winds_section"
+            android:textAlignment="center"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            app:layout_constraintBottom_toTopOf="@+id/constraintLayout7"
+            app:layout_constraintEnd_toEndOf="@+id/textView19"
+            app:layout_constraintStart_toStartOf="@+id/textView18"
+            app:layout_constraintTop_toBottomOf="@+id/constraintLayout4" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintLayout7"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_content_beginner_guide"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:elevation="2dp"
+            app:layout_constraintBottom_toTopOf="@+id/textView40"
+            app:layout_constraintEnd_toEndOf="@+id/textView30"
+            app:layout_constraintStart_toStartOf="@+id/textView30"
+            app:layout_constraintTop_toBottomOf="@+id/textView30">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideQr"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/bg_B_current_race"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_qr"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:layout_constraintBottom_toTopOf="@+id/textView34"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintHorizontal_chainStyle="spread_inside"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideMarkCard"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:backgroundTint="@color/bg_B_current_race"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_mark_card"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:layout_constraintBottom_toBottomOf="@+id/bt_guideQr"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideMachineCashless"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideMachineCashless"
+                app:layout_constraintTop_toTopOf="@+id/bt_guideQr" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideMachineCash"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="30dp"
+                android:backgroundTint="@color/bg_B_current_race"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_machine_cash"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:layout_constraintBottom_toBottomOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/bt_guideMachineCashless"
+                app:layout_constraintTop_toTopOf="@+id/bt_guideCashlessPurchase" />
+
+            <TextView
+                android:id="@+id/textView34"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="30dp"
+                android:lineSpacingExtra="@dimen/spacing_line_4sp"
+                android:text="@string/bt_qr"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideQr"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideQr"
+                app:layout_constraintTop_toBottomOf="@+id/bt_guideQr" />
+
+            <TextView
+                android:id="@+id/textView35"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_4sp"
+                android:text="@string/bt_mark"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView34"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideMarkCard"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideMarkCard" />
+
+            <TextView
+                android:id="@+id/textView36"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_4sp"
+                android:text="@string/bt_machine_cash"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView39"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideMachineCash"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideMachineCash" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideCashlessPurchase"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="30dp"
+                android:backgroundTint="@color/bg_B_current_race"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_cashless_purchase"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:layout_constraintBottom_toTopOf="@+id/textView38"
+                app:layout_constraintEnd_toStartOf="@+id/bt_guideMachineCashless"
+                app:layout_constraintHorizontal_chainStyle="spread_inside"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView34" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideMachineCashless"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:backgroundTint="@color/bg_B_current_race"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_machine_cashless"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:layout_constraintBottom_toBottomOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintEnd_toStartOf="@+id/bt_guideMachineCash"
+                app:layout_constraintStart_toEndOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintTop_toTopOf="@+id/bt_guideCashlessPurchase" />
+
+            <TextView
+                android:id="@+id/textView38"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:lineSpacingExtra="@dimen/spacing_line_4sp"
+                android:text="@string/bt_cashless_purchase"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideCashlessPurchase"
+                app:layout_constraintTop_toBottomOf="@+id/bt_guideCashlessPurchase" />
+
+            <TextView
+                android:id="@+id/textView39"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_4sp"
+                android:text="@string/bt_machine_cashless"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView38"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideMachineCashless"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideMachineCashless" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/textView40"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_title_beginner_guide"
+            android:backgroundTint="@color/bg_purple"
+            android:paddingVertical="5dp"
+            android:text="@string/title_racing_section"
+            android:textAlignment="center"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            app:layout_constraintBottom_toTopOf="@+id/constraintLayout9"
+            app:layout_constraintEnd_toEndOf="@+id/textView19"
+            app:layout_constraintStart_toStartOf="@+id/textView18"
+            app:layout_constraintTop_toBottomOf="@+id/constraintLayout7" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/constraintLayout9"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_content_beginner_guide"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:elevation="2dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/textView40"
+            app:layout_constraintStart_toStartOf="@+id/textView40"
+            app:layout_constraintTop_toBottomOf="@+id/textView40">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideTerminology"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/bg_light_purple"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_terminology"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:iconTint="@color/bg_purple"
+                app:layout_constraintBottom_toTopOf="@+id/textView41"
+                app:layout_constraintEnd_toStartOf="@+id/bt_guideSeminar"
+                app:layout_constraintHorizontal_chainStyle="spread_inside"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideSeminar"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:backgroundTint="@color/bg_light_purple"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_beginner_guide_bt"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:iconTint="@color/bg_purple"
+                app:layout_constraintBottom_toBottomOf="@+id/bt_guideTerminology"
+                app:layout_constraintEnd_toStartOf="@+id/bt_guideCatalogue"
+                app:layout_constraintStart_toEndOf="@+id/bt_guideTerminology"
+                app:layout_constraintTop_toTopOf="@+id/bt_guideTerminology" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_guideCatalogue"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="30dp"
+                android:backgroundTint="@color/bg_light_purple"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_bt_guide_catalogue"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:iconTint="@color/bg_purple"
+                app:layout_constraintBottom_toBottomOf="@+id/bt_guideTerminology"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/bt_guideSeminar"
+                app:layout_constraintTop_toTopOf="@+id/bt_guideTerminology" />
+
+            <TextView
+                android:id="@+id/textView41"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:text="@string/bt_terminology"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideTerminology"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideTerminology"
+                app:layout_constraintTop_toBottomOf="@+id/bt_guideTerminology" />
+
+            <TextView
+                android:id="@+id/textView42"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/bt_seminar"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView41"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideSeminar"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideSeminar" />
+
+            <TextView
+                android:id="@+id/textView43"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/bt_catalogue"
+                android:textAlignment="center"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView41"
+                app:layout_constraintEnd_toEndOf="@+id/bt_guideCatalogue"
+                app:layout_constraintStart_toStartOf="@+id/bt_guideCatalogue" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

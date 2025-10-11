@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- QR Code border -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M10,10 L90,10 L90,90 L10,90 Z" />
+    
+    <!-- QR Code white background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,15 L85,15 L85,85 L15,85 Z" />
+    
+    <!-- QR Code pattern - Top left corner -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,20 L35,20 L35,35 L20,35 Z M25,25 L30,25 L30,30 L25,30 Z" />
+    
+    <!-- QR Code pattern - Top right corner -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M65,20 L80,20 L80,35 L65,35 Z M70,25 L75,25 L75,30 L70,30 Z" />
+    
+    <!-- QR Code pattern - Bottom left corner -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,65 L35,65 L35,80 L20,80 Z M25,70 L30,70 L30,75 L25,75 Z" />
+    
+    <!-- QR Code pattern - Center and scattered dots -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M40,25 L45,25 L45,30 L40,30 Z M50,25 L55,25 L55,30 L50,30 Z M40,35 L45,35 L45,40 L40,40 Z M55,35 L60,35 L60,40 L55,40 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M25,40 L30,40 L30,45 L25,45 Z M40,45 L45,45 L45,50 L40,50 Z M55,45 L60,45 L60,50 L55,50 Z M70,40 L75,40 L75,45 L70,45 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M30,50 L35,50 L35,55 L30,55 Z M50,50 L55,50 L55,55 L50,55 Z M65,50 L70,50 L70,55 L65,55 Z M75,50 L80,50 L80,55 L75,55 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M40,60 L45,60 L45,65 L40,65 Z M55,60 L60,60 L60,65 L55,65 Z M70,60 L75,60 L75,65 L70,65 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M40,70 L45,70 L45,75 L40,75 Z M50,70 L55,70 L55,75 L50,75 Z M65,70 L70,70 L70,75 L65,75 Z" />
+    
+</vector>

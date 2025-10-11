@@ -1,0 +1,141 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:id="@+id/llTitle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/grey_background"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/change_email_screen_title_new"
+            android:textAlignment="center"
+            android:textColor="@color/text_primary_color"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvTitleOldEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/margin_40dp"
+        android:text="@string/old_email"
+        android:textColor="@color/text_primary_color"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llTitle" />
+
+    <TextView
+        android:id="@+id/tvOldEmail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="****@****.com"
+        android:textColor="@color/text_primary_color"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/tvTitleOldEmail"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitleOldEmail" />
+
+    <TextView
+        android:id="@+id/tvTitleCurrentPassword"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/margin_40dp"
+        android:layout_marginVertical="@dimen/margin_24dp"
+        android:text="@string/current_password"
+        android:textColor="@color/text_primary_color"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvOldEmail" />
+
+    <TextView
+        android:id="@+id/tv_noteNewPassword"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/margin_40dp"
+        android:letterSpacing="0.1"
+        android:lineSpacingExtra="5dp"
+        android:text="@string/rule_new_password"
+        android:textColor="@color/text_primary_color"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitleCurrentPassword" />
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/edtCurrentPassword"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_text_field"
+        android:layout_marginHorizontal="@dimen/margin_40dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_textbox"
+        android:elevation="@dimen/elevation_text_field"
+        android:hint="@string/password_form"
+        android:importantForAutofill="no"
+        android:inputType="textPassword"
+        android:paddingStart="10dp"
+        android:paddingEnd="@dimen/padding_text_password"
+        android:textColor="@color/text_primary_color"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_noteNewPassword" />
+
+    <ImageView
+        android:id="@+id/iv_passwordVisibility"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:elevation="10dp"
+        android:paddingStart="@dimen/padding_password_icon_start"
+        android:paddingEnd="@dimen/padding_password_icon_end"
+        android:src="@drawable/ic_password_visible"
+        app:layout_constraintBottom_toBottomOf="@id/edtCurrentPassword"
+        app:layout_constraintEnd_toEndOf="@id/edtCurrentPassword"
+        app:layout_constraintTop_toTopOf="@id/edtCurrentPassword" />
+
+
+    <Button
+        android:id="@+id/btnChange"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/height_button"
+        android:layout_marginHorizontal="@dimen/margin_40dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/button_disable"
+        android:enabled="false"
+        android:gravity="center"
+        android:letterSpacing="0.1"
+        android:text="@string/confirm"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/edtCurrentPassword" />
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator_checkEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

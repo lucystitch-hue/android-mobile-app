@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Generic fun/entertainment list icon -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M20,15 L100,15 C105,15 110,20 110,25 L110,55 C110,60 105,65 100,65 L20,65 C15,65 10,60 10,55 L10,25 C10,20 15,15 20,15 Z" />
+    
+    <!-- List items -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,25 L35,25 L35,30 L20,30 Z M40,25 L95,25 L95,30 L40,30 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,35 L35,35 L35,40 L20,40 Z M40,35 L95,35 L95,40 L40,40 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,45 L35,45 L35,50 L20,50 Z M40,45 L95,45 L95,50 L40,50 Z" />
+    
+    <!-- Fun star icon -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M85,20 L88,28 L96,28 L90,33 L92,41 L85,36 L78,41 L80,33 L74,28 L82,28 Z" />
+    
+</vector>

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView125"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/grey_background"
+        android:gravity="center"
+        android:minHeight="@dimen/height_screen_header"
+        android:text="@string/jockey_search"
+        android:textColor="@color/text_primary_color"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/sv_searchJockeyResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/grey_background"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView125">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cl_searchJockeyResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!--            <com.google.android.material.chip.ChipGroup-->
+            <!--                android:id="@+id/chipGroup_searchResult"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="5dp"-->
+            <!--                android:clipToPadding="false"-->
+            <!--                app:chipSpacingHorizontal="5dp"-->
+            <!--                app:chipSpacingVertical="-5dp"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/textView125"-->
+            <!--                app:selectionRequired="true"-->
+            <!--                app:singleSelection="true">-->
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchA"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchKa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchSa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchTa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchNa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchHa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchMa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchYa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchRa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_searchWa"
+                style="@style/ChipCustomStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="3dp"
+                android:textStyle="bold"
+                app:chipEndPadding="@dimen/padding_chip_search"
+                app:chipStartPadding="@dimen/padding_chip_search"
+                tools:text="A-Group" />
+            <!--            </com.google.android.material.chip.ChipGroup>-->
+            <androidx.constraintlayout.helper.widget.Flow
+                android:id="@+id/flow_searchJockeyResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:constraint_referenced_ids="chip_searchA,chip_searchKa,chip_searchSa,chip_searchTa,chip_searchNa,chip_searchHa,chip_searchMa,chip_searchYa,chip_searchRa,chip_searchWa"
+                app:flow_horizontalGap="4dp"
+                app:flow_maxElementsWrap="6"
+                app:flow_wrapMode="aligned"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_jockeyList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:nestedScrollingEnabled="false"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintTop_toBottomOf="@+id/tv_overlimitJockeyResult" />
+
+            <TextView
+                android:id="@+id/tv_overlimitJockeyResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/margin_screen_horizontal"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="@dimen/line_spacing_text"
+                android:textColor="@color/badge_red_notif"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/flow_searchJockeyResult"
+                tools:text="Currently, the maximum number of 30 registrations has been reached, so favorite horses cannot be registered.\nPlease remove other favorite horses."
+                tools:visibility="visible" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <View
+        android:id="@+id/view_ui"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

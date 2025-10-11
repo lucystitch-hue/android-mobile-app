@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="200">
+    
+    <!-- Banner background gradient -->
+    <path
+        android:pathData="M0,0 L400,0 L400,200 L0,200 Z">
+        <aapt:attr name="android:fillColor" xmlns:aapt="http://schemas.android.com/aapt">
+            <gradient
+                android:startY="0"
+                android:endY="200"
+                android:type="linear">
+                <item
+                    android:color="#1976D2"
+                    android:offset="0.0" />
+                <item
+                    android:color="#42A5F5"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Ticket icon -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M50,60 L150,60 C155,60 160,65 160,70 L160,130 C160,135 155,140 150,140 L50,140 C45,140 40,135 40,130 L40,70 C40,65 45,60 50,60 Z" />
+    
+    <!-- Ticket details -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M55,70 L145,70 L145,75 L55,75 Z M55,85 L145,85 L145,90 L55,90 Z M55,100 L145,100 L145,105 L55,105 Z M55,115 L145,115 L145,120 L55,120 Z" />
+    
+    <!-- Text: BETTING TICKET MEMORIAL -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M180,80 C185,80 187,82 187,87 C187,92 185,90 180,90 L178,90 L178,80 M190,80 L190,90 M190,85 L195,82 M195,88 L190,85 M200,80 L200,90 M200,85 L205,85 M205,80 L205,90 M210,80 L210,90 M210,85 L215,82 M215,88 L210,85 M220,80 L220,90 M225,80 L225,90 M225,85 L230,85 M230,80 L230,90 M235,80 L235,90 M240,80 L240,90 M240,85 L245,85 M245,80 L245,90"
+        android:strokeWidth="1" />
+    
+    <!-- Second line text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M180,105 L180,115 M180,110 L185,107 M185,113 L180,110 M190,105 L190,115 M190,110 L195,110 M195,105 L195,115 M200,105 C205,105 207,107 207,112 C207,117 205,115 200,115 L198,115 L198,105 M210,105 L210,115 M215,105 L215,115 M215,110 L220,110 M220,105 L220,115 M225,105 L225,115 M230,105 L230,115 M230,110 L235,107 M235,113 L230,110 M240,105 L240,115 M245,105 L245,115 M245,110 L250,107 M250,113 L245,110 M255,105 L255,115 M260,105 L260,115 M260,110 L265,110 M265,105 L265,115 M270,105 C275,105 277,107 277,112 C277,117 275,115 270,115 L268,115 L268,105 M280,105 L280,115 M280,110 L285,107 M285,113 L280,110 M290,105 L290,115 M295,105 L295,115 M295,110 L300,107 M300,113 L295,110 M305,105 L305,115 M310,105 L310,115 M310,110 L315,110 M315,105 L315,115 M320,105 L320,115 M325,105 L325,115 M325,110 L330,110 M330,105 L330,115"
+        android:strokeWidth="1" />
+        
+    <!-- Horse racing elements -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M300,30 C305,27 310,30 312,35 L314,33 C316,30 318,32 320,35 L322,37 C324,39 326,41 326,45 L326,52 C326,54 324,56 322,56 L320,56 C318,56 316,54 316,52 L316,48 L314,50 C312,52 310,50 310,48 L308,46 C306,44 304,42 302,40 Z" />
+    
+</vector>

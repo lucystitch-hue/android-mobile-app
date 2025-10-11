@@ -1,0 +1,156 @@
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="fontFamily">@font/fonts</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/fonts</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowEnableSplitTouch">false</item>
+        <item name="android:splitMotionEvents">false</item>
+
+    </style>
+
+    <!--    Transparent bottomsheet-->
+    <style name="TransparentBottomSheetDialog" parent="Theme.Design.Light.BottomSheetDialog">
+        <!--<item name="android:windowCloseOnTouchOutside">false</item>-->
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.3</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <!--    Custom cardview for changing corner radius-->
+    <style name="CustomCardViewStyle" parent="@style/Widget.MaterialComponents.CardView">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay_card_custom_corners</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay_card_custom_corners" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopRight">4dp</item>
+        <item name="cornerSizeTopLeft">4dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="borderWidth">0dp</item>
+    </style>
+
+    <style name="ChipCustomStyle" parent="@style/Widget.Material3.Chip.Suggestion.Elevated">
+        <item name="chipBackgroundColor">@color/chip_background_selector</item>
+        <item name="android:textColor">@color/chip_text_color_selector</item>
+        <item name="android:textStyle">bold</item>
+        <item name="chipCornerRadius">5dp</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+    </style>
+
+    <!-- Toolbar -->
+    <style name="ToolbarProfile" parent="Widget.MaterialComponents.Toolbar">
+        <item name="titleTextAppearance">@style/My_TextAppearance_Toolbar</item>
+        <item name="android:elevation" ns1:ignore="NewApi">@dimen/design_appbar_elevation</item>
+        <item name="android:background">?attr/colorPrimary</item>
+        <item name="titleTextColor">?attr/colorOnPrimary</item>
+        <item name="subtitleTextColor">@color/material_on_primary_emphasis_medium</item>
+        <item name="android:theme">@style/ThemeOverlay.MaterialComponents.Toolbar.Primary</item>
+        <item name="popupTheme">@style/ThemeOverlay.MaterialComponents.Toolbar.Popup.Primary</item>
+    </style>
+
+    <!-- Toolbar -->
+    <style name="ToolbarHome" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/My_TextAppearance_Toolbar</item>
+        <item name="android:elevation" ns1:ignore="NewApi">@dimen/design_appbar_elevation</item>
+        <item name="android:background">?attr/colorPrimary</item>
+        <item name="titleTextColor">?attr/colorOnPrimary</item>
+        <item name="subtitleTextColor">@color/material_on_primary_emphasis_medium</item>
+        <item name="android:theme">@style/ThemeOverlay.MaterialComponents.Toolbar.Primary</item>
+        <item name="popupTheme">@style/ThemeOverlay.MaterialComponents.Toolbar.Popup.Primary</item>
+    </style>
+
+    <style name="My_TextAppearance_Toolbar" parent="@style/TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <style name="Main_Toolbar" parent="@style/TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Helvetica font-->
+    <style name="FontForNumberBold" parent="AppTheme">
+        <item name="fontFamily">@font/helvetica_bold</item>
+        <item name="android:fontFamily">@font/helvetica_bold</item>
+    </style>
+
+    <style name="FontForNumberNormal" parent="AppTheme">
+        <item name="fontFamily">@font/helvetica</item>
+        <item name="android:fontFamily">@font/helvetica</item>
+    </style>
+
+
+    <style name="TabLayoutTextStyle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Spinner Theme -->
+    <style name="SpinnerTheme" parent="Widget.AppCompat.TextView.SpinnerItem">
+        <item name="android:background">@drawable/bg_spinner_v2</item>
+    </style>
+
+    <!-- Title style -->
+    <style name="TitleStyle" parent="AppTheme">
+        <item name="fontFamily">@font/fonts</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textFontWeight" ns1:targetApi="p">700</item>
+    </style>
+
+    <style name="MainActivityTheme" parent="AppTheme">
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+
+    <!--  Bottom Navigation View -->
+    <style name="MyBottomNavView" parent="Widget.MaterialComponents.BottomNavigationView.Colored">
+        <item name="itemTextAppearance">@style/MyBottomNavViewTextAppearance</item>
+        <item name="itemTextAppearanceActive">@style/MyBottomNavViewTextAppearance</item>
+        <item name="itemTextAppearanceInactive">@style/MyBottomNavViewTextAppearance</item>
+    </style>
+
+    <style name="MyBottomNavViewTextAppearance" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="QrTheme" parent="AppTheme">
+        <!-- Status bar color. -->
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <style name="MyTabLayoutTextStyle" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="MyToggleButtonStyle" parent="Widget.Material3.Button.ElevatedButton">
+        <item name="backgroundTint">@color/toggle_button_color_selector</item>
+        <item name="android:textColor">@color/toggle_button_text_color_selector</item>
+        <item name="android:elevation">5dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="MyFavAppearanceOverlay">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+        <item name="cornerSizeTopLeft">10dp</item>
+        <item name="cornerSizeBottomLeft">10dp</item>
+    </style>
+
+</resources>

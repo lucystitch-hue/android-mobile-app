@@ -1,0 +1,206 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@android:color/white"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/ll_newPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@color/grey_background"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/change_email_screen_title"
+                android:textSize="@dimen/text_size_16sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/imageView5"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.0"
+                app:layout_constraintVertical_chainStyle="packed"
+                tools:targetApi="p" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvTitleVerifyEmail"
+            style="@style/TitleStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/margin_24dp"
+            android:gravity="center"
+            android:text="@string/input_verify_code"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ll_newPassword" />
+
+        <ImageView
+            android:id="@+id/tvOldEmail"
+            android:layout_width="75dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_40dp"
+            android:src="@drawable/ic_verify_email"
+            android:textColor="@color/text_disable_color"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitleVerifyEmail"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvGuide"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/margin_24dp"
+            android:gravity="center"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="5dp"
+            android:text="@string/guide_get_verify_code"
+            app:layout_constraintTop_toBottomOf="@+id/tvOldEmail"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTitleVerifyCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/margin_24dp"
+            android:lineSpacingExtra="5dp"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:text="@string/verify_code"
+            app:layout_constraintTop_toBottomOf="@+id/tvGuide"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <com.imt.test.common.ui.EditTextNoAutoFill
+            android:id="@+id/edtVerifyCode"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginHorizontal="@dimen/margin_24dp"
+            android:layout_marginTop="12dp"
+            android:padding="@dimen/padding10"
+            android:textSize="14sp"
+            android:background="@drawable/bg_edittext_long"
+            android:elevation="3dp"
+            android:maxLength="6"
+            android:ems="10"
+            android:inputType="number"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitleVerifyCode"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/btnChange"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/dark_orange"
+            android:layout_marginHorizontal="@dimen/margin_24dp"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:text="@string/change"
+            android:letterSpacing="0.1"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/edtVerifyCode" />
+
+        <TextView
+            android:id="@+id/tvDontGetEmail"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/margin_24dp"
+            android:lineSpacingExtra="5dp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:text="@string/dont_get_email"
+            android:textSize="13sp"
+            app:layout_constraintTop_toBottomOf="@+id/btnChange"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_24dp"
+            android:layout_marginVertical="@dimen/padding_8dp"
+            android:letterSpacing="0.1"
+            android:text="@string/resent"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="@android:color/transparent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDontGetEmail"
+            app:rippleColor="#33AAAAAA"
+            app:strokeColor="@color/black"
+            app:strokeWidth="2dp" />
+
+        <TextView
+            android:id="@+id/tv_note"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="10dp"
+            android:justificationMode="inter_word"
+            android:lineSpacingExtra="10dp"
+            android:text="@string/notes_confirmation"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_codeResent"
+            tools:ignore="UnusedAttribute" />
+
+        <TextView
+            android:id="@+id/textView44"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:justificationMode="inter_word"
+            android:lineSpacingExtra="10sp"
+            android:padding="0dp"
+            android:text="@string/notes_confirmation_cont"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@+id/tv_note"
+            app:layout_constraintStart_toStartOf="@+id/tv_note"
+            app:layout_constraintEnd_toEndOf="@+id/tv_note"
+            tools:targetApi="o" />
+
+        <TextView
+            android:id="@+id/tv_codeResent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/otp_code_resent"
+            android:textAlignment="center"
+            android:textColor="@color/dark_orange"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="invisible"
+            app:layout_constraintEnd_toEndOf="@+id/btnResent"
+            app:layout_constraintStart_toStartOf="@+id/btnResent"
+            app:layout_constraintTop_toBottomOf="@+id/btnResent"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

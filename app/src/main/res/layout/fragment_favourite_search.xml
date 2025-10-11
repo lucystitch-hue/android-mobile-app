@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/                <TextView
+                            <TextView
+                    android:id="@+id/textView115"
+                     <CheckBox
+                    android:id="@+id/cb_mare"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Female Horse"
+                    android:textStyle="bold"     <CheckBox
+                    android:id="@+id/cb_stallion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Male Horse"
+                    android:textStyle="bold"              android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Gender"
+                    android:textColor="@color/colorPrimary"  android:id="@+id/textView114"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Affiliation"
+                    android:textColor="@color/colorPrimary"d"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/white"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tv_titleFavSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/grey_background"
+                android:gravity="center"
+                android:minHeight="@dimen/height_screen_header"
+                tools:text="Horse Search"
+                android:textColor="@color/text_primary_color"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView112"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/grey_background"
+                android:gravity="center_vertical"
+                android:minHeight="40dp"
+                android:paddingHorizontal="@dimen/margin_screen_horizontal"
+                android:text="@string/text_search_condition"
+                android:textColor="@color/text_primary_color"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tv_titleFavSearch" />
+
+            <TextView
+                android:id="@+id/tv_nameFavSearch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/margin_screen_horizontal"
+                android:layout_marginTop="10dp"
+                tools:text="Horse Name"
+                android:textColor="@color/colorPrimary"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView112" />
+
+            <EditText
+                android:id="@+id/et_nameSearch"
+                style="@style/TextAppearance.AppCompat.Widget.DropDownItem"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/height_text_field"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/bg_textbox"
+                android:elevation="@dimen/elevation_text_field"
+                android:ems="10"
+                android:inputType="text"
+                android:paddingHorizontal="@dimen/padding_text_field"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/tv_nameFavSearch"
+                app:layout_constraintTop_toBottomOf="@+id/tv_nameFavSearch"
+                app:layout_constraintWidth_percent="0.55" />
+
+            <Spinner
+                android:id="@+id/spinner_optionSearch"
+                style="@style/SpinnerTheme"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="@dimen/margin_screen_horizontal"
+                android:elevation="@dimen/elevation_text_field"
+                app:layout_constraintBottom_toBottomOf="@+id/et_nameSearch"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/et_nameSearch"
+                app:layout_constraintTop_toTopOf="@+id/et_nameSearch" />
+
+            <TextView
+                android:id="@+id/tv_invalidInputSearch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:letterSpacing="0.05"
+                android:lineSpacingExtra="@dimen/line_spacing_text"
+                tools:text="Horse name must be at least 2 characters.\nPlease enter in full-width Katakana or Hiragana."
+                android:textColor="@color/badge_red_notif"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toEndOf="@+id/spinner_optionSearch"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/et_nameSearch"
+                app:layout_constraintTop_toBottomOf="@+id/et_nameSearch"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/tv_ruleFavSearch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:letterSpacing="0.05"
+                android:lineSpacingExtra="@dimen/line_spacing_text"
+                app:layout_constraintStart_toStartOf="@+id/tv_nameFavSearch"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toEndOf="@+id/spinner_optionSearch"
+                app:layout_constraintHorizontal_bias="0.0"
+                tools:text="※Horse name must be entered in full-width Katakana or Hiragana with at least 2 characters."
+                app:layout_constraintTop_toBottomOf="@+id/tv_invalidInputSearch" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cl_optionSearch"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:layout_constraintEnd_toEndOf="@+id/spinner_optionSearch"
+                app:layout_constraintStart_toStartOf="@+id/et_nameSearch"
+                app:layout_constraintTop_toBottomOf="@id/tv_ruleFavSearch">
+
+                <TextView
+                    android:id="@+id/textView115"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Affiliation"
+                    android:textColor="@color/colorPrimary"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <CheckBox
+                    android:id="@+id/cb_miura"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:checked="true"
+                    android:text="@string/text_miura"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="@+id/cb_stallion"
+                    app:layout_constraintStart_toStartOf="@+id/cb_stallion"
+                    app:layout_constraintTop_toBottomOf="@+id/textView115" />
+
+                <CheckBox
+                    android:id="@+id/cb_ritto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:checked="true"
+                    android:text="@string/text_ritto"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@+id/cb_miura"
+                    app:layout_constraintEnd_toEndOf="@+id/cb_mare"
+                    app:layout_constraintStart_toStartOf="@+id/cb_mare"
+                    app:layout_constraintTop_toTopOf="@+id/cb_miura" />
+
+                <TextView
+                    android:id="@+id/textView117"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Gender"
+                    android:textColor="@color/colorPrimary"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cb_miura" />
+
+                <CheckBox
+                    android:id="@+id/cb_stallion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:checked="true"
+                    android:text="Male Horse"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/cb_mare"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/textView117" />
+
+                <CheckBox
+                    android:id="@+id/cb_mare"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/margin_screen_horizontal"
+                    tools:checked="true"
+                    android:text="Female Horse"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@+id/cb_stallion"
+                    app:layout_constraintEnd_toStartOf="@id/cb_horse"
+                    app:layout_constraintStart_toEndOf="@+id/cb_stallion"
+                    app:layout_constraintTop_toTopOf="@+id/cb_stallion" />
+
+                <CheckBox
+                    android:id="@+id/cb_horse"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:checked="true"
+                    android:text="Gelding"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@+id/cb_stallion"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toEndOf="@+id/cb_mare"
+                    app:layout_constraintTop_toTopOf="@+id/cb_stallion"
+                    app:layout_constraintVertical_bias="1.0" />
+
+                <TextView
+                    android:id="@+id/textView118"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Active/Retired"
+                    android:textColor="@color/colorPrimary"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cb_stallion" />
+
+                <CheckBox
+                    android:id="@+id/cb_active"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:checked="true"
+                    android:text="Active"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="@+id/cb_stallion"
+                    app:layout_constraintStart_toStartOf="@+id/cb_stallion"
+                    app:layout_constraintTop_toBottomOf="@+id/textView118" />
+
+                <CheckBox
+                    android:id="@+id/cb_deletion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Retired"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@+id/cb_active"
+                    app:layout_constraintEnd_toEndOf="@+id/cb_mare"
+                    app:layout_constraintStart_toStartOf="@+id/cb_mare"
+                    app:layout_constraintTop_toTopOf="@+id/cb_active" />
+
+                <TextView
+                    android:id="@+id/textView119"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:letterSpacing="0.05"
+                    android:lineSpacingExtra="@dimen/line_spacing_text"
+                    android:text="@string/text_search_horse_from_2000"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cb_active" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <Button
+                android:id="@+id/bt_faveSearch"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/margin_screen_horizontal"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="40dp"
+                android:backgroundTint="@color/dark_orange"
+                android:minHeight="@dimen/height_button"
+                android:text="Search"
+                android:textSize="@dimen/text_size_button"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/spinner_optionSearch"
+                app:layout_constraintStart_toStartOf="@+id/et_nameSearch"
+                app:layout_constraintTop_toBottomOf="@+id/cl_optionSearch"
+                app:layout_constraintVertical_bias="0.0" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <View
+        android:id="@+id/view_ui"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

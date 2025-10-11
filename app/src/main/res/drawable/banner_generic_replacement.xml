@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="150dp"
+    android:viewportWidth="400"
+    android:viewportHeight="150">
+    
+    <!-- Background gradient -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M0,0 L400,0 L400,150 L0,150 Z" />
+    
+    <!-- Decorative elements -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M0,0 L400,0 L350,150 L0,150 Z" />
+    
+    <!-- Horse silhouette -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M50,60 C60,55 70,60 75,70 L80,65 C85,60 90,65 95,70 L100,75 C105,80 110,85 110,95 L110,110 C110,115 105,120 100,120 L95,120 C90,120 85,115 85,110 L85,100 L80,105 C75,110 70,105 70,100 L65,95 C60,90 55,85 50,80 Z" />
+    
+    <!-- Racing track -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M30,120 L370,120 C375,120 380,125 380,130 C380,135 375,140 370,140 L30,140 C25,140 20,135 20,130 C20,125 25,120 30,120 Z" />
+    
+    <!-- Title text area -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,40 L350,40 C355,40 360,45 360,50 L360,80 C360,85 355,90 350,90 L150,90 C145,90 140,85 140,80 L140,50 C140,45 145,40 150,40 Z" />
+    
+    <!-- Sample text (would be actual text in real implementation) -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M160,55 L160,75 M160,65 L175,65 M175,55 L175,75 M185,55 C195,55 200,60 200,65 C200,70 195,75 185,75 L180,75 L180,55 M210,55 C220,55 225,60 225,65 C225,70 220,75 210,75 L205,75 L205,55 M235,55 L235,75 M235,65 L250,55 M250,65 L235,65 M260,55 L260,75 M270,55 L270,75 M270,65 L285,65 M285,55 L285,75"
+        android:strokeWidth="1"
+        android:strokeColor="#2E7D32" />
+        
+</vector>

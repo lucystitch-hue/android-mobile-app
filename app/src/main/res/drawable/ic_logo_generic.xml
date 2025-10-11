@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M100,20 C144.18,20 180,55.82 180,100 C180,144.18 144.18,180 100,180 C55.82,180 20,144.18 20,100 C20,55.82 55.82,20 100,20 Z" />
+    
+    <!-- Horse silhouette -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M65,70 C75,65 85,70 90,80 L95,75 C100,70 105,75 110,80 L115,85 C120,90 125,95 125,105 L125,120 C125,125 120,130 115,130 L110,130 C105,130 100,125 100,120 L100,110 L95,115 C90,120 85,115 85,110 L80,105 C75,100 70,95 65,90 Z" />
+    
+    <!-- Racing track element -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M50,140 L150,140 C155,140 160,145 160,150 C160,155 155,160 150,160 L50,160 C45,160 40,155 40,150 C40,145 45,140 50,140 Z" />
+    
+    <!-- Text: HR (Horse Racing) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,120 L70,150 M70,135 L85,135 M85,120 L85,150 M95,120 L95,150 M95,135 L110,120 M110,135 L95,135" 
+        android:strokeWidth="3"
+        android:strokeColor="#FFD700" />
+</vector>

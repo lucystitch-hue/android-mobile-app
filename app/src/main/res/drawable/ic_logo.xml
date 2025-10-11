@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="147.8835dp"
+    android:viewportWidth="206"
+    android:viewportHeight="272">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M103,20 C147.18,20 183,55.82 183,100 C183,144.18 147.18,180 103,180 C58.82,180 23,144.18 23,100 C23,55.82 58.82,20 103,20 Z" />
+    
+    <!-- Horse silhouette -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,80 C80,75 90,80 95,90 L100,85 C105,80 110,85 115,90 L120,95 C125,100 130,105 130,115 L130,130 C130,135 125,140 120,140 L115,140 C110,140 105,135 105,130 L105,120 L100,125 C95,130 90,125 90,120 L85,115 C80,110 75,105 70,100 Z" />
+    
+    <!-- Racing track -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M50,150 L156,150 C161,150 166,155 166,160 C166,165 161,170 156,170 L50,170 C45,170 40,165 40,160 C40,155 45,150 50,150 Z" />
+    
+    <!-- Text: Horse Racing -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,200 L30,250 M30,225 L55,225 M55,200 L55,250 M70,200 L70,250 M70,225 L95,200 M95,225 L70,225 M110,200 C120,200 125,205 125,215 C125,225 120,230 110,230 L100,230 L100,200 M140,200 C150,200 155,205 155,215 C155,225 150,230 140,230 L130,230 L130,200 M160,200 L160,250 M175,200 L175,250 M175,225 L185,215 M185,235 L175,225"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+        
+</vector>

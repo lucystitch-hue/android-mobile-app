@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+            android:id="@+id/auth_navigation">
+
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.imt.test.ui.authentication.login.LoginFragment"
+        android:label=""
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_forgotPasswordFragment"
+            app:destination="@id/forgotPasswordFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_biometricFragment"
+            app:destination="@id/biometricFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/termsConditionsFragment"
+        android:name="com.imt.test.ui.authentication.termsConditions.TermsConditionsFragment"
+        android:label="@string/login_terms_title"
+        tools:layout="@layout/fragment_terms_conditions">
+        <action
+            android:id="@+id/action_termsConditionsFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.imt.test.ui.authentication.forgotPassword.ForgotPasswordFragment"
+        android:label="@string/forgot_password"
+        tools:layout="@layout/fragment_forgot_password">
+        <action
+            android:id="@+id/action_forgotPasswordFragment_to_confirmationCodeFragment"
+            app:destination="@id/confirmationCodeFragment">
+            <argument
+                android:name="actionType"
+                app:argType="com.imt.test.common.util.ActionType" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.imt.test.ui.authentication.register.RegisterFragment"
+        android:label="@string/sign_up"
+        tools:layout="@layout/fragment_register_email">
+        <action
+            android:id="@+id/action_registerFragment_to_confirmationCodeFragment"
+            app:destination="@id/confirmationCodeFragment">
+            <argument
+                android:name="actionType"
+                app:argType="com.imt.test.common.util.ActionType" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/confirmationCodeFragment"
+        android:name="com.imt.test.ui.authentication.confirmationCode.ConfirmationCodeFragment"
+        tools:layout="@layout/fragment_confirmation_code">
+        <action
+            android:id="@+id/action_confirmationCodeFragment_to_newPasswordFragment"
+            app:destination="@id/newPasswordFragment" />
+        <action
+            android:id="@+id/action_confirmationCodeFragment_to_informationMemberFragment"
+            app:destination="@id/informationMemberFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="false"/>
+        <action
+            android:id="@+id/action_confirmationCodeFragment_to_changePasswordFragment"
+            app:destination="@id/changePasswordFragment"/>
+        <argument
+            android:name="actionType"
+            app:argType="com.imt.test.common.util.ActionType"
+            android:defaultValue="SIGNUP" />
+        <argument
+            android:name="signUpData"
+            android:defaultValue="@null"
+            app:argType="com.imt.test.ui.models.SignUpDataUiModel"
+            app:nullable="true" />
+        <argument
+            android:name="changePasswordParams"
+            android:defaultValue="@null"
+            app:argType="com.imt.test.ui.models.ChangePasswordParams"
+            app:nullable="true" />
+        <argument android:name="birthday" android:defaultValue="@null" app:argType="string"
+                  app:nullable="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/newPasswordFragment"
+        android:name="com.imt.test.ui.authentication.newPassword.NewPasswordFragment"
+        android:label="Password Reset"
+        tools:layout="@layout/fragment_new_password">
+        <argument
+            android:name="userId"
+            android:defaultValue=""
+            app:argType="string" />
+        <argument
+            android:name="actionType"
+            app:argType="com.imt.test.common.util.ActionType" />
+        <argument
+            android:name="email"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/informationMemberFragment"
+        android:name="com.imt.test.ui.profile.information_member.InformationMemberFragment"
+        android:label="@string/link_information_member_title"
+        tools:layout="@layout/fragment_information_member">
+        <action
+            android:id="@+id/showServicesInUseFragment"
+            app:destination="@id/servicesInUseFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/servicesInUseFragment"
+        android:name="com.imt.test.ui.profile.information_member.ServicesInUseFragment"
+        android:label="@string/link_services_in_use_title"
+        tools:layout="@layout/fragment_services_in_use">
+        <action
+            android:id="@+id/showTriggerForRegistrationFragment"
+            app:destination="@id/triggerForRegistrationFragment" />
+        <action
+            android:id="@+id/action_servicesInUseFragment_to_confirmRegistrationInformationFragment"
+            app:destination="@id/confirmRegistrationInformationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/triggerForRegistrationFragment"
+        android:name="com.imt.test.ui.profile.information_member.TriggerForRegistrationFragment"
+        android:label="@string/link_trigger_for_registration_title"
+        tools:layout="@layout/fragment_trigger_for_registration">
+        <action
+            android:id="@+id/showConfirmRegistrationInformationFragment"
+            app:destination="@id/confirmRegistrationInformationFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/confirmRegistrationInformationFragment"
+        android:name="com.imt.test.ui.profile.information_member.ConfirmRegistrationInformationFragment"
+        android:label="@string/confirm_registration_information"
+        tools:layout="@layout/fragment_confirm_registration_information">
+        <action
+            android:id="@+id/action_confirmRegistrationInformationFragment_to_biometricFragment"
+            app:destination="@id/biometricFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/biometricFragment"
+        android:name="com.imt.test.ui.authentication.biometric.BiometricFragment"
+        android:label="Biometric Authentication"
+        tools:layout="@layout/fragment_biometric">
+        <argument
+            android:name="loginInfo"
+            app:argType="com.imt.test.ui.models.LoginInfo" />
+        <argument
+            android:name="userId"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+</navigation>

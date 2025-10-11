@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="200">
+    
+    <!-- Banner background with gradient -->
+    <path
+        android:pathData="M0,0 L400,0 L400,200 L0,200 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="0"
+                android:endY="200"
+                android:type="linear">
+                <item
+                    android:color="#4CAF50"
+                    android:offset="0.0" />
+                <item
+                    android:color="#2E7D32"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Main ticket shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50 L350,50 C360,50 370,60 370,70 L370,130 C370,140 360,150 350,150 L50,150 C40,150 30,140 30,130 L30,70 C30,60 40,50 50,50 Z" />
+    
+    <!-- Ticket perforations -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M60,60 L340,60 L340,65 L60,65 Z M60,80 L340,80 L340,85 L60,85 Z M60,100 L340,100 L340,105 L60,105 Z M60,120 L340,120 L340,125 L60,125 Z M60,140 L340,140 L340,145 L60,145 Z" />
+    
+    <!-- Horse racing elements -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M80,75 C85,72 90,75 92,80 L94,78 C96,75 98,77 100,80 L102,82 C104,84 106,86 106,90 L106,97 C106,99 104,101 102,101 L100,101 C98,101 96,99 96,97 L96,93 L94,95 C92,97 90,95 90,93 L88,91 C86,89 84,87 82,85 Z" />
+    
+    <!-- Racing track lines -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M120,90 L320,90 C325,90 330,95 330,100 C330,105 325,110 320,110 L120,110 C115,110 110,105 110,100 C110,95 115,90 120,90 Z" />
+    
+    <!-- Text: BETTING MEMORIAL -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M150,70 C155,70 157,72 157,77 C157,82 155,80 150,80 L148,80 L148,70 M160,70 L160,80 M160,75 L165,72 M165,78 L160,75 M170,70 L170,80 M170,75 L175,75 M175,70 L175,80 M180,70 L180,80 M180,75 L185,72 M185,78 L180,75 M190,70 L190,80 M195,70 L195,80 M195,75 L200,75 M200,70 L200,80 M205,70 L205,80 M210,70 L210,80 M210,75 L215,75 M215,70 L215,80"
+        android:strokeWidth="1" />
+    
+    <!-- Second line -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M150,115 L150,125 M155,115 L155,125 M155,120 L160,117 M160,123 L155,120 M165,115 L165,125 M170,115 L170,125 M170,120 L175,117 M175,123 L170,120 M180,115 C185,115 187,117 187,122 C187,127 185,125 180,125 L178,125 L178,115 M190,115 L190,125 M190,120 L195,117 M195,123 L190,120 M200,115 L200,125 M205,115 L205,125 M205,120 L210,117 M210,123 L205,120 M215,115 L215,125 M220,115 L220,125 M220,120 L225,120 M225,115 L225,125 M230,115 L230,125 M235,115 L235,125 M235,120 L240,120 M240,115 L240,125"
+        android:strokeWidth="1" />
+        
+</vector>

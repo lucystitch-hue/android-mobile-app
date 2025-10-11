@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:background="@color/grey_background"
+        android:orientation="vertical"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent">
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:text="@string/priority_display_settings"
+            android:textColor="@color/text_primary_color"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/radioGroup_priority"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:paddingHorizontal="30dp"
+            android:paddingVertical="20dp">
+
+            <RadioButton
+                android:id="@+id/radio_eastCourse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/priority_east_main_course"
+                android:textStyle="bold"
+                android:paddingHorizontal="15dp"
+                android:button="@drawable/selector_radio_button" />
+
+            <RadioButton
+                android:id="@+id/radio_westCourse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/priority_west_home_course"
+                android:paddingHorizontal="15dp"
+                android:textStyle="bold"
+                android:button="@drawable/selector_radio_button" />
+
+            <RadioButton
+                android:id="@+id/radio_game3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/priority_game_3"
+                android:paddingHorizontal="15dp"
+                android:textStyle="bold"
+                android:button="@drawable/selector_radio_button" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="40dp"
+            android:paddingBottom="30dp"
+            android:paddingHorizontal="30dp"
+            android:lineSpacingExtra="8sp"
+            android:textSize="14sp"
+            android:letterSpacing="0.05"
+            android:text="@string/priority_settings_text"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnChange"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_gravity="center"
+            android:layout_marginHorizontal="@dimen/margin_36dp"
+            android:layout_marginBottom="@dimen/margin_10dp"
+            android:backgroundTint="@color/dark_orange"
+            android:gravity="center"
+            android:text="@string/change"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

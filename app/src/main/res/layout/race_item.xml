@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingHorizontal="10dp"
+    android:paddingVertical="5dp">
+
+
+    <TextView
+        android:id="@+id/tvLocation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_textview_location_blue"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingVertical="3dp"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tvDate"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.15"
+        tools:text="Tokyo" />
+
+    <TextView
+        android:id="@+id/tvDate"
+        style="@style/FontForNumberBold"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="6dp"
+        android:gravity="center"
+        android:letterSpacing="0.05"
+        android:textColor="#49454F"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tvNameRace"
+        app:layout_constraintStart_toEndOf="@+id/tvLocation"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.2"
+        tools:text="2/18(Sat)" />
+
+    <TextView
+        android:id="@+id/tvNameRace"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="4dp"
+        android:gravity="center_vertical"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tvType"
+        app:layout_constraintStart_toEndOf="@+id/tvDate"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Diamond Stakes" />
+
+    <TextView
+        android:id="@+id/tvType"
+        style="@style/FontForNumberBold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="6dp"
+        android:background="@color/bg_type_green"
+        android:gravity="center"
+        android:minWidth="32dp"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/tvLocation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvNameRace"
+        app:layout_constraintTop_toTopOf="@+id/tvLocation"
+        tools:ignore="SmallSp"
+        tools:text="J-GIII" />
+</androidx.constraintlayout.widget.ConstraintLayout><!--<?xml version="1.0" encoding="utf-8"?>-->
+    <!--<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+    <!--              xmlns:app="http://schemas.android.com/apk/res-auto"-->
+    <!--              xmlns:tools="http://schemas.android.com/tools"-->
+    <!--              android:layout_width="match_parent"-->
+    <!--              android:layout_height="wrap_content"-->
+    <!--              android:paddingVertical="5dp"-->
+    <!--              android:paddingHorizontal="20dp"-->
+    <!--              android:orientation="horizontal">-->
+    <!--<TextView-->
+    <!--        android:id="@+id/tvLocation"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_weight="0.9"-->
+    <!--        android:textColor="@color/white"-->
+    <!--        android:paddingVertical="3dp"-->
+    <!--        android:gravity="center"-->
+    <!--        android:textStyle="bold"-->
+    <!--        android:textSize="12sp"-->
+    <!--        android:background="@drawable/bg_textview_location_blue"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toEndOf="@+id/imageView"-->
+    <!--        app:layout_constraintTop_toTopOf="parent"-->
+    <!--        tools:text="Tokyo" />-->
+
+    <!--<TextView-->
+    <!--        android:id="@+id/tvDate"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_weight="1.2"-->
+    <!--        android:textSize="13sp"-->
+    <!--        android:textStyle="bold"-->
+    <!--        android:layout_marginStart="@dimen/padding5"-->
+    <!--        android:gravity="center"-->
+    <!--        app:layout_constraintStart_toEndOf="@+id/imageView"-->
+    <!--        app:layout_constraintTop_toBottomOf="@+id/name"-->
+    <!--        tools:text="2/18(Sat)" />-->
+
+    <!--<TextView-->
+    <!--        android:id="@+id/tvType"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_weight="0.6"-->
+    <!--        android:layout_marginHorizontal="5dp"-->
+    <!--        android:background="@color/bg_type_green"-->
+    <!--        android:textSize="10sp"-->
+    <!--        android:textStyle="bold"-->
+    <!--        android:gravity="center"-->
+    <!--        android:textColor="@color/white"-->
+    <!--        app:layout_constraintStart_toEndOf="@+id/imageView"-->
+    <!--        app:layout_constraintTop_toBottomOf="@+id/name"-->
+    <!--        tools:text="GIII" />-->
+
+
+    <!--<TextView-->
+    <!--        android:id="@+id/tvNameRace"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_weight="2.5"-->
+    <!--        android:gravity="center_vertical"-->
+    <!--        android:textStyle="bold"-->
+    <!--        android:textSize="13sp"-->
+    <!--        tools:text="Diamond Stakes" />-->
+    <!--</LinearLayout>-->

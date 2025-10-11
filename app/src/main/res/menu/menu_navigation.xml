@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/menu_home" />
+
+    <item
+        android:id="@+id/trainingOrRaceFragment"
+        android:icon="@drawable/ic_live_video"
+        android:title="@string/menu_training_or_race" />
+
+    <item
+        android:id="@+id/votingOnlineFragment"
+        android:icon="@drawable/ic_skip_login"
+        android:title="@string/menu_vote" />
+
+    <item
+        android:id="@+id/raceLiveFragment"
+        android:icon="@drawable/ic_race_live"
+        android:title="@string/menu_live" />
+
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_setting"
+        android:title="@string/menu_setting" />
+
+</menu>

@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey_background">
+
+    <TextView
+        android:id="@+id/tv_menuTitle"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="@string/menu_info_title"
+        android:textColor="@color/text_primary_color"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_menuTitle"
+        app:tabBackground="@android:color/white"
+        app:tabIndicatorAnimationMode="linear"
+        app:tabIndicatorFullWidth="true"
+        app:tabMode="scrollable"
+        android:overScrollMode="never"
+        app:tabSelectedTextColor="@color/text_primary_color"
+        app:tabTextAppearance="@style/MyTabLayoutTextStyle"
+        app:tabTextColor="@color/text_disable_color">
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_refund_amount" />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_race" />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_race_horse" />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_jockey_trainer" />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/reading" />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_rules" />
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_facility_info" />
+    </com.google.android.material.tabs.TabLayout>
+
+    <ScrollView
+        android:id="@+id/sv_menu"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tabLayout"
+        app:layout_constraintVertical_bias="0.0">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tv_refundAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#D0D0D0"
+                android:paddingHorizontal="10dp"
+                android:text="@string/menu_refund_amount"
+                android:textColor="@android:color/background_dark"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_refundList"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_refund"
+                app:iconGravity="textStart"
+                app:iconSize="28dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_calendar"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="@+id/bt_calendar"
+                app:layout_constraintTop_toBottomOf="@id/tv_refundAmount" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_raceResultSearch"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_result_bt"
+                app:iconGravity="textStart"
+                app:iconSize="28dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_baba"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="@+id/bt_baba"
+                app:layout_constraintTop_toTopOf="@+id/bt_refundList" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_win5"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_win5"
+                app:iconGravity="top"
+                app:iconSize="40dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_featuredRace"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="@+id/bt_featuredRace"
+                app:layout_constraintTop_toTopOf="@+id/bt_refundList" />
+
+
+            <TextView
+                android:id="@+id/tv_race"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#D0D0D0"
+                android:paddingHorizontal="10dp"
+                android:text="@string/menu_race"
+                android:textColor="@android:color/background_dark"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView109" />
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_calendar"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_calendar"
+                app:iconGravity="textStart"
+                app:iconSize="28dp"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_race" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_baba"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_baba"
+                app:iconGravity="textStart"
+                app:iconSize="32dp"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="@+id/guideline1"
+                app:layout_constraintTop_toTopOf="@+id/bt_calendar" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_featuredRace"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_star_filled"
+                app:iconGravity="textStart"
+                app:iconSize="28dp"
+                app:layout_constraintEnd_toStartOf="@+id/guideline3"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="@+id/guideline2"
+                app:layout_constraintTop_toTopOf="@+id/bt_calendar" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_overseaRace"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_oversea_race"
+                app:iconGravity="textStart"
+                app:iconSize="36dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_chainStyle="spread"
+                app:layout_constraintStart_toStartOf="@+id/guideline3"
+                app:layout_constraintTop_toTopOf="@+id/bt_calendar" />
+
+            <TextView
+                android:id="@+id/textView69"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/calendar"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_calendar" />
+
+            <TextView
+                android:id="@+id/textView83"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_baba"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView69"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintStart_toStartOf="@+id/guideline1" />
+
+            <TextView
+                android:id="@+id/textView84"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_featured_race"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView69"
+                app:layout_constraintEnd_toStartOf="@+id/guideline3"
+                app:layout_constraintStart_toStartOf="@+id/guideline2" />
+
+            <TextView
+                android:id="@+id/textView85"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_oversea_race"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView69"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/guideline3" />
+
+            <TextView
+                android:id="@+id/tv_horse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#D0D0D0"
+                android:paddingHorizontal="10dp"
+                android:text="@string/menu_race_horse"
+                android:textColor="@android:color/background_dark"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView69" />
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_thisWeekHorseSearch"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_this_week_horse"
+                app:iconGravity="textStart"
+                app:iconSize="38dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_calendar"
+
+                app:layout_constraintStart_toStartOf="@+id/bt_calendar"
+                app:layout_constraintTop_toBottomOf="@id/tv_horse" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_raceHorseSearch"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_horse_search_bt"
+                app:iconGravity="textStart"
+                app:iconSize="28dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_baba"
+                app:layout_constraintStart_toStartOf="@+id/bt_baba"
+                app:layout_constraintTop_toTopOf="@+id/bt_thisWeekHorseSearch" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_specialRaceRegisteredHorse"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_special_race_registered_horse"
+                app:iconGravity="textStart"
+                app:iconSize="36dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_featuredRace"
+                app:layout_constraintStart_toStartOf="@+id/bt_featuredRace"
+                app:layout_constraintTop_toTopOf="@+id/bt_thisWeekHorseSearch" />
+
+            <TextView
+                android:id="@+id/textView88"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/horse_running_this_week"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_thisWeekHorseSearch" />
+
+            <TextView
+                android:id="@+id/textView89"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/horse_search"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView88"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintStart_toStartOf="@+id/guideline1" />
+
+            <TextView
+                android:id="@+id/textView90"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/special_race_bt"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView88"
+                app:layout_constraintEnd_toStartOf="@+id/guideline3"
+                app:layout_constraintStart_toStartOf="@+id/guideline2" />
+
+            <TextView
+                android:id="@+id/tv_jockeyTrainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#D0D0D0"
+                android:paddingHorizontal="10dp"
+                android:text="@string/menu_jockey_trainer"
+                android:textColor="@android:color/background_dark"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView88" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_jockeyData"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_jockey_bt"
+                app:iconGravity="top"
+                app:iconSize="38dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_calendar"
+                app:layout_constraintStart_toStartOf="@+id/bt_calendar"
+                app:layout_constraintTop_toBottomOf="@id/tv_jockeyTrainer" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_trainerData"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_trainer_bt"
+                app:iconGravity="textStart"
+                app:iconSize="28dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_baba"
+                app:layout_constraintStart_toStartOf="@+id/bt_baba"
+                app:layout_constraintTop_toTopOf="@+id/bt_jockeyData" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_almostAchievedRecord"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_almost_achieved_record"
+                app:iconGravity="textStart"
+                app:iconSize="32dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_featuredRace"
+                app:layout_constraintStart_toStartOf="@+id/bt_featuredRace"
+                app:layout_constraintTop_toTopOf="@+id/bt_jockeyData" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_newJockeyData"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_new_jockey_data"
+                app:iconGravity="textStart"
+                app:iconSize="36dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_overseaRace"
+                app:layout_constraintStart_toStartOf="@+id/bt_overseaRace"
+                app:layout_constraintTop_toTopOf="@+id/bt_jockeyData" />
+
+            <TextView
+                android:id="@+id/textView92"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/jockey_directory"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_jockeyData" />
+
+            <TextView
+                android:id="@+id/textView93"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/trainer_directory"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView92"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintStart_toStartOf="@+id/guideline1" />
+
+            <TextView
+                android:id="@+id/textView94"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_almost_achieved"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView92"
+                app:layout_constraintEnd_toStartOf="@+id/guideline3"
+                app:layout_constraintStart_toStartOf="@+id/guideline2" />
+
+            <TextView
+                android:id="@+id/textView95"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_new_jockey_data"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView92"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/guideline3" />
+
+            <TextView
+                android:id="@+id/tv_reading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#D0D0D0"
+                android:paddingHorizontal="10dp"
+                android:text="@string/reading"
+                android:textColor="@android:color/background_dark"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView94" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_jockeyReading"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_jockey_reading"
+                app:iconGravity="textStart"
+                app:iconSize="32dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_calendar"
+                app:layout_constraintStart_toStartOf="@+id/bt_calendar"
+                app:layout_constraintTop_toBottomOf="@+id/tv_reading" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_trainerReading"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_trainer_reading"
+                app:iconGravity="textStart"
+                app:iconSize="34dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_baba"
+                app:layout_constraintStart_toStartOf="@+id/bt_baba"
+                app:layout_constraintTop_toTopOf="@+id/bt_jockeyReading" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_stallionReading"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_stallion_reading"
+                app:iconGravity="textStart"
+                app:iconSize="34dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_featuredRace"
+                app:layout_constraintStart_toStartOf="@+id/bt_featuredRace"
+                app:layout_constraintTop_toTopOf="@+id/bt_jockeyReading" />
+
+            <TextView
+                android:id="@+id/textView97"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_jockey_reading"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_jockeyReading" />
+
+            <TextView
+                android:id="@+id/textView98"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_trainer_reading"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView97"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintStart_toStartOf="@+id/guideline1" />
+
+            <TextView
+                android:id="@+id/textView99"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_horse_reading"
+
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView97"
+                app:layout_constraintEnd_toStartOf="@+id/guideline3"
+                app:layout_constraintStart_toStartOf="@+id/guideline2" />
+
+            <TextView
+                android:id="@+id/tv_rules"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#D0D0D0"
+                android:paddingHorizontal="10dp"
+                android:text="@string/menu_rules"
+                android:textColor="@android:color/background_dark"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView97" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_horseRacingFirstTimeGuide"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_beginner_guide_bt"
+                app:iconGravity="textStart"
+                app:iconSize="32dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_calendar"
+                app:layout_constraintStart_toStartOf="@+id/bt_calendar"
+                app:layout_constraintTop_toBottomOf="@+id/tv_rules" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_horseRacingTicketRule"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_ticket_rule"
+                app:iconGravity="textStart"
+                app:iconSize="36dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_baba"
+                app:layout_constraintStart_toStartOf="@+id/bt_baba"
+                app:layout_constraintTop_toTopOf="@+id/bt_horseRacingFirstTimeGuide" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_win5Explanation"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_win5_explanation"
+                app:iconGravity="textStart"
+                app:iconSize="38dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_featuredRace"
+                app:layout_constraintStart_toStartOf="@+id/bt_featuredRace"
+                app:layout_constraintTop_toTopOf="@+id/bt_horseRacingFirstTimeGuide" />
+
+            <TextView
+                android:id="@+id/textView101"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/beginner_guide"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_horseRacingFirstTimeGuide" />
+
+            <TextView
+                android:id="@+id/textView102"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_ticket_rules"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView101"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintStart_toStartOf="@+id/guideline1" />
+
+            <TextView
+                android:id="@+id/textView103"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_win5_explanation"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView101"
+                app:layout_constraintEnd_toStartOf="@+id/guideline3"
+                app:layout_constraintStart_toStartOf="@+id/guideline2" />
+
+            <TextView
+                android:id="@+id/tv_facility"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#D0D0D0"
+                android:paddingHorizontal="10dp"
+                android:text="@string/menu_facility_info"
+                android:textColor="@android:color/background_dark"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView101" />
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_raceCourseInfo"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="150dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/ic_facility"
+                app:iconGravity="textStart"
+                app:iconSize="30dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/bt_calendar"
+                app:layout_constraintStart_toStartOf="@+id/bt_calendar"
+                app:layout_constraintTop_toBottomOf="@+id/tv_facility"
+                app:layout_constraintVertical_bias="0.0" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bt_windInfo"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="@dimen/size_button"
+                android:layout_height="@dimen/size_button"
+                android:backgroundTint="@android:color/white"
+                android:elevation="2dp"
+                app:icon="@drawable/img_win"
+                app:iconGravity="textStart"
+                app:iconSize="36dp"
+                app:layout_constraintEnd_toEndOf="@+id/bt_baba"
+                app:layout_constraintStart_toStartOf="@+id/bt_baba"
+                app:layout_constraintTop_toTopOf="@+id/bt_raceCourseInfo" />
+
+            <TextView
+                android:id="@+id/textView106"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/racecourse_information"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/bt_raceCourseInfo" />
+
+            <TextView
+                android:id="@+id/textView107"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/menu_wind_info"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView106"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintStart_toStartOf="@+id/guideline1" />
+
+            <TextView
+                android:id="@+id/textView108"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/refund"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/guideline1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_refundList" />
+
+            <TextView
+                android:id="@+id/textView109"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/race_history_search"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView108"
+                app:layout_constraintEnd_toStartOf="@+id/guideline2"
+                app:layout_constraintStart_toStartOf="@+id/guideline1" />
+
+            <TextView
+                android:id="@+id/textView110"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_line_5sp"
+                android:paddingStart="@dimen/padding_menu_text"
+                android:paddingEnd="@dimen/padding_menu_text"
+                android:text="@string/win5_bt"
+                android:textAlignment="center"
+                android:textSize="@dimen/font_size_menu"
+                android:textStyle="bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBaseline_toBaselineOf="@+id/textView108"
+                app:layout_constraintEnd_toStartOf="@+id/guideline3"
+                app:layout_constraintStart_toStartOf="@+id/guideline2" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.25" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.50" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.75" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator_menu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

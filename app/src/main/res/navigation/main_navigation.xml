@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainNav"
+    app:startDestination="@id/homeFragment">
+
+    <!--    Global actions -->
+    <action
+        android:id="@+id/action_global_registerMemberFragment"
+        app:destination="@id/registerMemberFragment"
+        app:launchSingleTop="true" />
+    <action
+        android:id="@+id/action_global_numberLinkFragment"
+        app:destination="@id/numberLinkFragment"
+        app:launchSingleTop="true" />
+    <action
+        android:id="@+id/action_global_umacaRegisterFragment"
+        app:destination="@id/umacaRegisterFragment">
+        <argument
+            android:name="umacaAction"
+            app:argType="com.imt.test.common.util.UmacaAction" />
+    </action>
+
+    <action
+        android:id="@+id/action_global_umacaInfoFragment"
+        app:destination="@id/umacaInfoFragment" />
+
+    <action
+        android:id="@+id/action_global_VotingOnlineFragment"
+        app:destination="@id/votingOnlineFragment"
+        app:launchSingleTop="true" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.imt.test.ui.home.HomeFragment"
+        android:label=""
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/moveToBettingTicketMemorialFragment"
+            app:destination="@id/bettingTicketMemorialFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_beginnerGuideFragment"
+            app:destination="@id/beginnerGuideFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_geckoViewFragment"
+            app:destination="@id/geckoViewFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_raceLiveFragment"
+            app:destination="@id/raceLiveFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_trainingOrRaceFragment"
+            app:destination="@id/trainingOrRaceFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_favouriteListFragment"
+            app:destination="@id/favouriteListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bettingTicketMemorialFragment"
+        android:name="com.imt.test.ui.ticketMemorial.BettingTicketMemorialFragment"
+        android:label=""
+        tools:layout="@layout/fragment_betting_ticket_memorial">
+        <action
+            android:id="@+id/action_bettingTicketMemorialFragment_to_listBettingTicketMemorialFragment"
+            app:destination="@id/listBettingTicketMemorialFragment" />
+        <action
+            android:id="@+id/showResultScanQrCode"
+            app:destination="@id/resultScanQrCodeFragment" />
+        <action
+            android:id="@+id/action_bettingTicketMemorialFragment_to_scanQrLeftFragment"
+            app:destination="@id/scanQrLeftFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/listBettingTicketMemorialFragment"
+        android:name="com.imt.test.ui.ticketMemorial.listBettingTicketMemorial.ListBettingTicketMemorialFragment"
+        android:label=""
+        tools:layout="@layout/fragment_list_betting_ticket_memorial">
+        <action
+            android:id="@+id/showDetail"
+            app:destination="@id/detailBettingTicketFragment">
+            <argument
+                android:name="ticket"
+                app:argType="com.imt.test.ui.models.BettingTicketModel" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailBettingTicketFragment"
+        android:name="com.imt.test.ui.ticketMemorial.detailBettingTicket.DetailBettingTicketFragment"
+        android:label=""
+        tools:layout="@layout/fragment_detail_betting_ticket">
+        <argument
+            android:name="ticket"
+            app:argType="com.imt.test.ui.models.BettingTicketModel" />
+        <argument
+            android:name="ticketList"
+            app:argType="com.imt.test.ui.models.BettingTicketModel[]" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultScanQrCodeFragment"
+        android:name="com.imt.test.ui.ticketMemorial.resultScanQrCode.ResultScanQrCodeFragment"
+        android:label=""
+        tools:layout="@layout/fragment_result_scan_qr_code">
+        <action
+            android:id="@+id/moveToListBettingTicket"
+            app:destination="@id/listBettingTicketMemorialFragment"
+            app:popUpTo="@id/bettingTicketMemorialFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/trainingOrRaceFragment"
+        android:name="com.imt.test.ui.training.TrainingRaceFragment"
+        android:label=""
+        tools:layout="@layout/fragment_training_race">
+        <action
+            android:id="@+id/action_trainingOrRaceFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment">
+            <argument
+                android:name="link"
+                app:argType="string" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/votingOnlineFragment"
+        android:name="com.imt.test.ui.voting_online.VotingOnlineFragment"
+        android:label=""
+        tools:layout="@layout/fragment_voting_online" >
+        <action
+            android:id="@+id/action_votingOnlineFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" >
+            <argument
+                android:name="link"
+                app:argType="string" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/raceLiveFragment"
+        android:name="com.imt.test.ui.live.LiveFragment"
+        android:label=""
+        tools:layout="@layout/fragment_live" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.imt.test.ui.profile.ProfileFragment"
+        android:label=""
+        tools:layout="@layout/fragment_profile">
+
+        <action
+            android:id="@+id/goToNoti"
+            app:destination="@id/notificationsFragment" />
+
+        <action
+            android:id="@+id/showInformationMemberFragment"
+            app:destination="@id/changeInformationUserFragment" />
+        <action
+            android:id="@+id/showRegisterMemberFragment"
+            app:destination="@id/registerMemberFragment"
+            app:launchSingleTop="true" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+
+        <action
+            android:id="@+id/moveToClubTestNet"
+            app:destination="@id/clubTestNetFragment" />
+
+        <action
+            android:id="@+id/moveToChangeEmail"
+            app:destination="@id/changeEmailFragment" />
+
+        <action
+            android:id="@+id/moveToChangePassword"
+            app:destination="@id/changePasswordFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_policyFragment"
+            app:destination="@id/policyFragment">
+            <argument
+                android:name="type"
+                android:defaultValue="0"
+                app:argType="integer" />
+        </action>
+
+        <action
+            android:id="@+id/moveToAppWithdrawal"
+            app:destination="@id/appWithdrawalFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_questionnairesFragment"
+            app:destination="@id/questionnairesFragment" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_inquiriesOrImprovementRequestsFragment"
+            app:destination="@id/inquiriesOrImprovementRequestsFragment" />
+
+        <action
+            android:id="@+id/moveProfilefragment_to_NumberLinkFragment"
+            app:destination="@id/numberLinkFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_registerMemberFragment"
+            app:destination="@id/registerMemberFragment"
+            app:launchSingleTop="true" />
+        <action
+            android:id="@+id/action_profileFragment_to_confirmationCodeFragment"
+            app:destination="@id/confirmationCodeFragment">
+            <argument
+                android:name="actionType"
+                app:argType="com.imt.test.common.util.ActionType" />
+        </action>
+        <action
+            android:id="@+id/action_profileFragment_to_biometricSettingFragment"
+            app:destination="@id/biometricSettingFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_sendOtpFragment"
+            app:destination="@id/sendOtpFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_umacaRegisterFragment"
+            app:destination="@id/umacaRegisterFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_umacaInfoFragment"
+            app:destination="@id/umacaInfoFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_prioritySettingsFragment"
+            app:destination="@id/prioritySettingsFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_securitySettingsFragment"
+            app:destination="@id/securitySettingsFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_favouriteListFragment"
+            app:destination="@id/favouriteListFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/numberLinkFragment"
+        android:name="com.imt.test.ui.profile.ipat.NumberLinkFragment"
+        android:label=""
+        tools:layout="@layout/fragment_number_link">
+        <action
+            android:id="@+id/showRegisterMemberFragment"
+            app:destination="@id/registerMemberFragment"
+            app:launchSingleTop="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/clubTestNetFragment"
+        android:name="com.imt.test.ui.profile.club_test_net.ClubTestNetFragment"
+        android:label=""
+        tools:layout="@layout/fragment_club_test_net" />
+
+    <fragment
+        android:id="@+id/registerMemberFragment"
+        android:name="com.imt.test.ui.profile.register_member.RegisterMemberFragment"
+        android:label=""
+        tools:layout="@layout/fragment_register_member">
+        <argument
+            android:name="param"
+            app:argType="com.imt.test.ui.models.RegistLinkNumberParam" />
+        <action
+            android:id="@+id/showNumberLinkFragment"
+            app:destination="@id/numberLinkFragment"
+            app:launchSingleTop="true"
+            app:popUpTo="@+id/registerMemberFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/changeInformationUserFragment"
+        android:name="com.imt.test.ui.profile.change_infomation_user.ChangeInformationUserFragment"
+        android:label=""
+        tools:layout="@layout/fragment_change_information_user">
+
+        <action
+            android:id="@+id/showInputChangeInformationUser"
+            app:destination="@id/inputChangeInformationUserFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/inputChangeInformationUserFragment"
+        android:name="com.imt.test.ui.profile.change_infomation_user.InputChangeInformationUserFragment"
+        android:label=""
+        tools:layout="@layout/fragment_input_change_information_user">
+        <action
+            android:id="@+id/backProfile"
+            app:destination="@id/profileFragment" />
+        <argument
+            android:name="userInfo"
+            android:defaultValue="@null"
+            app:argType="com.imt.test.ui.models.UserInfoDataUiModel"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.imt.test.ui.profile.settings.SettingsFragment"
+        android:label=""
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.imt.test.ui.profile.notification.NotificationsFragment"
+        android:label="">
+        <action
+            android:id="@+id/notificationsFragment_to_notificationDetailFragment"
+            app:destination="@id/notificationDetailFragment">
+            <argument
+                android:name="messageCode"
+                android:defaultValue=""
+                app:argType="string" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/notificationDetailFragment"
+        android:name="com.imt.test.ui.profile.notification.NotificationDetailFragment"
+        android:label="">
+        <argument
+            android:name="messageCode"
+            android:defaultValue=""
+            app:argType="string" />
+        <action
+            android:id="@+id/action_notificationDetailFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/changeEmailFragment"
+        android:name="com.imt.test.ui.profile.change_email.ChangeEmailFragment"
+        android:label=""
+        tools:layout="@layout/fragment_change_email">
+        <action
+            android:id="@+id/changeEmailFragment_to_registerEmailFragment"
+            app:destination="@id/registerEmailFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerEmailFragment"
+        android:name="com.imt.test.ui.profile.change_email.RegisterEmailFragment"
+        android:label=""
+        tools:layout="@layout/fragment_register_email_profile">
+        <action
+            android:id="@+id/registerEmailFragment_to_verifyEmailFragment"
+            app:destination="@id/verifyEmailFragment" />
+        <argument
+            android:name="password"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_registerEmailFragment_to_requestChangeEmailFailedFragment"
+            app:destination="@id/requestChangeEmailFailedFragment" />
+        <action
+            android:id="@+id/action_registerEmailFragment_to_requestChangeEmailSuccessFragment"
+            app:destination="@id/requestChangeEmailSuccessFragment"
+            app:popUpTo="@id/changeEmailFragment"
+            app:popUpToInclusive="false"
+            app:popUpToSaveState="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/verifyEmailFragment"
+        android:name="com.imt.test.ui.profile.change_email.VerifyEmailFragment"
+        android:label=""
+        tools:layout="@layout/fragment_verify_email">
+        <argument
+            android:name="changeEmailParams"
+            android:defaultValue="@null"
+            app:argType="com.imt.test.ui.models.ChangeEmailParams"
+            app:nullable="true" />
+
+        <action
+            android:id="@+id/backProfile"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/changePasswordFragment"
+        android:name="com.imt.test.ui.profile.change_password.ChangePasswordFragment"
+        android:label=""
+        tools:layout="@layout/fragment_change_password">
+        <action
+            android:id="@+id/changePasswordFragment_to_verifyPasswordFragment"
+            app:destination="@id/verifyPasswordFragment" />
+
+        <action
+            android:id="@+id/action_forgotPasswordFragment_to_confirmationCodeFragment"
+            app:destination="@id/confirmationCodeFragment">
+            <argument
+                android:name="actionType"
+                app:argType="com.imt.test.common.util.ActionType" />
+        </action>
+        <action
+            android:id="@+id/action_changePasswordFragment_to_sendOtpFragment"
+            app:destination="@id/sendOtpFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/confirmationCodeFragment"
+        android:name="com.imt.test.ui.authentication.confirmationCode.ConfirmationCodeFragment"
+        android:label=""
+        tools:layout="@layout/fragment_confirmation_code">
+        <argument
+            android:name="actionType"
+            android:defaultValue="SIGNUP"
+            app:argType="com.imt.test.common.util.ActionType" />
+        <argument
+            android:name="changePasswordParams"
+            android:defaultValue="@null"
+            app:argType="com.imt.test.ui.models.ChangePasswordParams"
+            app:nullable="true" />
+        <argument
+            android:name="signUpData"
+            android:defaultValue="@null"
+            app:argType="com.imt.test.ui.models.SignUpDataUiModel"
+            app:nullable="true" />
+        <action
+            android:id="@+id/action_confirmationCodeFragment_to_newPasswordFragment"
+            app:destination="@id/newPasswordFragment" />
+        <action
+            android:id="@+id/action_confirmationCodeFragment_to_changePasswordFragment"
+            app:destination="@id/changePasswordFragment" />
+        <action
+            android:id="@+id/action_confirmationCodeFragment_to_informationMemberFragment"
+            app:destination="@id/informationMemberFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="false" />
+        <argument
+            android:name="birthday"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/newPasswordFragment"
+        android:name="com.imt.test.ui.authentication.newPassword.NewPasswordFragment"
+        android:label=""
+        tools:layout="@layout/fragment_new_password">
+        <argument
+            android:name="userId"
+            android:defaultValue=""
+            app:argType="string" />
+        <argument
+            android:name="actionType"
+            app:argType="com.imt.test.common.util.ActionType" />
+        <argument
+            android:name="email"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/verifyPasswordFragment"
+        android:name="com.imt.test.ui.profile.change_password.VerifyPasswordFragment"
+        android:label=""
+        tools:layout="@layout/fragment_confirmation_code">
+        <action
+            android:id="@+id/backProfile"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/appWithdrawalFragment"
+        android:name="com.imt.test.ui.profile.app_withdrawal.AppWithdrawalFragment"
+        android:label=""
+        tools:layout="@layout/fragment_app_withdrawal" />
+
+    <fragment
+        android:id="@+id/policyFragment"
+        android:name="com.imt.test.ui.profile.policy.PolicyFragment"
+        tools:layout="@layout/fragment_policy">
+        <argument
+            android:name="type"
+            android:defaultValue="0"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/questionnairesFragment"
+        android:name="com.imt.test.ui.questionnaires.QuestionnairesFragment"
+        android:label=""
+        tools:layout="@layout/fragment_questionnaires" />
+
+    <fragment
+        android:id="@+id/inquiriesOrImprovementRequestsFragment"
+        android:name="com.imt.test.ui.profile.inquiries_or_improvement_requests.InquiriesOrImprovementRequestsFragment"
+        android:label=""
+        tools:layout="@layout/fragment_inquiries_or_improvement_requests" />
+
+    <fragment
+        android:id="@+id/beginnerGuideFragment"
+        android:name="com.imt.test.ui.beginnerGuide.BeginnerGuideFragment"
+        android:label=""
+        tools:layout="@layout/fragment_beginner_guide">
+        <action
+            android:id="@+id/action_beginnerGuideFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/webViewFragment"
+        android:name="com.imt.test.ui.webView.WebViewFragment"
+        android:label=""
+        tools:layout="@layout/fragment_webview">
+        <argument
+            android:name="link"
+            app:argType="string" />
+        <argument
+            android:name="shouldUsePost"
+            android:defaultValue="false"
+            app:argType="boolean" />
+        <action
+            android:id="@+id/action_webViewFragment_to_geckoViewFragment"
+            app:destination="@id/geckoViewFragment" />
+        <argument
+            android:name="messageCode"
+            android:defaultValue="@null"
+            app:argType="string"
+            app:nullable="true" />
+        <action
+            android:id="@+id/action_webViewFragment_to_favouriteListFragment"
+            app:destination="@id/favouriteListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/geckoViewFragment"
+        android:name="com.imt.test.ui.webView.GeckoViewFragment"
+        android:label=""
+        tools:layout="@layout/fragment_live">
+        <argument
+            android:name="link"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_geckoViewFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/biometricSettingFragment"
+        android:name="com.imt.test.ui.profile.biometric_setting.BiometricSettingFragment"
+        android:label=""
+        tools:layout="@layout/fragment_biometric_setting" />
+
+    <fragment
+        android:id="@+id/sendOtpFragment"
+        android:name="com.imt.test.ui.profile.send_otp.SendOtpFragment"
+        android:label=""
+        tools:layout="@layout/fragment_send_otp">
+        <argument
+            android:name="actionType"
+            app:argType="com.imt.test.common.util.ActionType" />
+        <action
+            android:id="@+id/action_sendOtpFragment_to_confirmationCodeFragment"
+            app:destination="@id/confirmationCodeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/requestChangeEmailFailedFragment"
+        android:name="com.imt.test.ui.profile.change_email.RequestChangeEmailFailedFragment"
+        android:label=""
+        tools:layout="@layout/fragment_request_change_email_failed" />
+
+    <fragment
+        android:id="@+id/requestChangeEmailSuccessFragment"
+        android:name="com.imt.test.ui.profile.change_email.RequestChangeEmailSuccessFragment"
+        android:label=""
+        tools:layout="@layout/fragment_request_change_email_success">
+        <argument
+            android:name="newEmail"
+            app:argType="string" />
+        <argument
+            android:name="currentPassword"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scanQrLeftFragment"
+        android:name="com.imt.test.ui.ticketMemorial.scanQRCode.ScanQrLeftFragment"
+        android:label=""
+        tools:layout="@layout/fragment_scan_qr">
+        <action
+            android:id="@+id/action_scanQrLeftFragment_to_resultScanQrCodeFragment"
+            app:destination="@id/resultScanQrCodeFragment"
+            app:popUpTo="@id/bettingTicketMemorialFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/umacaRegisterFragment"
+        android:name="com.imt.test.ui.profile.umaca.UmacaRegisterFragment"
+        android:label=""
+        tools:layout="@layout/fragment_umaca_register">
+        <action
+            android:id="@+id/action_umacaRegisterFragment_to_umacaInfoFragment"
+            app:destination="@id/umacaInfoFragment"
+            app:popUpTo="@id/umacaRegisterFragment"
+            app:popUpToInclusive="true" />
+        <argument
+            android:name="umacaAction"
+            app:argType="com.imt.test.common.util.UmacaAction" />
+        <argument
+            android:name="umacaModel"
+            android:defaultValue="@null"
+            app:argType="com.imt.test.ui.models.UmacaUiModel"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/umacaInfoFragment"
+        android:name="com.imt.test.ui.profile.umaca.UmacaInfoFragment"
+        android:label=""
+        tools:layout="@layout/fragment_umaca_info">
+        <action
+            android:id="@+id/action_umacaInfoFragment_to_umacaRegisterFragment"
+            app:destination="@id/umacaRegisterFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/prioritySettingsFragment"
+        android:name="com.imt.test.ui.profile.priority_settings.PrioritySettingsFragment"
+        android:label=""
+        tools:layout="@layout/fragment_priority_settings" />
+
+    <fragment
+        android:id="@+id/securitySettingsFragment"
+        android:name="com.imt.test.ui.profile.security_settings.SecuritySettingsFragment"
+        android:label=""
+        tools:layout="@layout/fragment_security_settings" />
+
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.imt.test.ui.menu.MenuFragment"
+        android:label=""
+        tools:layout="@layout/fragment_menu">
+        <action
+            android:id="@+id/action_menuFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_beginnerGuideFragment"
+            app:destination="@id/beginnerGuideFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favouriteListFragment"
+        android:name="com.imt.test.ui.favourite.list.FavouriteListFragment"
+        android:label=""
+        tools:layout="@layout/fragment_favourite_list">
+        <action
+            android:id="@+id/action_favouriteListFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <argument
+            android:name="type"
+            android:defaultValue="HORSE_SEARCH"
+            app:argType="com.imt.test.common.util.SearchType" />
+        <action
+            android:id="@+id/action_favouriteListFragment_to_favouriteSearchFragment"
+            app:destination="@id/favouriteSearchFragment" />
+        <action
+            android:id="@+id/action_favouriteListFragment_to_topTenFragment"
+            app:destination="@id/topTenFragment" />
+        <action
+            android:id="@+id/action_favouriteListFragment_to_favouriteSearchJockeyFragment"
+            app:destination="@id/favouriteSearchJockeyFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favouriteSearchFragment"
+        android:name="com.imt.test.ui.favourite.search.horse.FavouriteSearchFragment"
+        android:label=""
+        tools:layout="@layout/fragment_favourite_search">
+        <argument
+            android:name="type"
+            android:defaultValue="HORSE_SEARCH"
+            app:argType="com.imt.test.common.util.SearchType" />
+        <action
+            android:id="@+id/action_favouriteSearchFragment_to_favouriteSearchResultFragment"
+            app:destination="@id/favouriteSearchResultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favouriteSearchResultFragment"
+        android:name="com.imt.test.ui.favourite.search.horse.FavouriteSearchResultFragment"
+        android:label=""
+        tools:layout="@layout/fragment_favourite_search_result">
+        <argument
+            android:name="type"
+            app:argType="com.imt.test.common.util.SearchType" />
+        <argument
+            android:name="keyword"
+            android:defaultValue=""
+            app:argType="string" />
+        <action
+            android:id="@+id/action_favouriteSearchResultFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <argument
+            android:name="resultList"
+            app:argType="com.imt.test.ui.models.FavouriteItemUiModel[]" />
+        <argument
+            android:name="resultListOriginalSize"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/topTenFragment"
+        android:name="com.imt.test.ui.favourite.top_ten.TopTenFragment"
+        android:label=""
+        tools:layout="@layout/fragment_top_ten" />
+
+    <fragment
+        android:id="@+id/favouriteSearchJockeyFragment"
+        android:name="com.imt.test.ui.favourite.search.jockey.FavouriteSearchJockeyFragment"
+        android:label=""
+        tools:layout="@layout/fragment_favourite_search_jockey">
+        <action
+            android:id="@+id/action_favouriteSearchJockeyFragment_to_favouriteSearchJockeyResultFragment"
+            app:destination="@id/favouriteSearchJockeyResultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favouriteSearchJockeyResultFragment"
+        android:name="com.imt.test.ui.favourite.search.jockey.FavouriteSearchJockeyResultFragment"
+        android:label=""
+        tools:layout="@layout/fragment_favourite_search_jockey_result">
+        <action
+            android:id="@+id/action_favouriteSearchJockeyResultFragment_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+        <argument
+            android:name="index"
+            android:defaultValue="0"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/skip_login_dialog_fragment"
+        android:name="com.imt.test.ui.skip_login.SkipLoginDialogFragment"
+        android:label=""
+        tools:layout="@layout/fragment_dialog_skip_login" />
+</navigation>

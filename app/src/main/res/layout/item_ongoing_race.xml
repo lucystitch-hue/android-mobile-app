@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_currentRace"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="5dp"
+        app:layout_constraintBottom_toBottomOf="@+id/bt_video"
+        app:layout_constraintEnd_toStartOf="@+id/bt_resultOdds"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/bt_video">
+
+        <TextView
+            android:id="@+id/tv_length"
+            style="@style/FontForNumberBold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:textColor="@color/text_disable_color"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@id/tv_round"
+            app:layout_constraintTop_toBottomOf="@id/tv_name"
+            tools:text="Dirt 1600m 16 horses" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tv_round"
+            style="@style/FontForNumberBold"
+            android:layout_width="@dimen/width_round_number"
+            android:layout_height="0dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_round"
+            android:gravity="bottom|center_horizontal"
+            android:textAlignment="gravity"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintDimensionRatio="W, 88:93"
+            app:layout_constraintEnd_toStartOf="@id/tv_round"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:gravity="center"
+            tools:text="1R\n12:10" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:textAlignment="gravity"
+            android:textSize="11.5sp"
+            android:textStyle="bold"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintBottom_toTopOf="@id/tv_length"
+            app:layout_constraintEnd_toStartOf="@id/tv_type"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toEndOf="@id/tv_round"
+            app:layout_constraintTop_toTopOf="@+id/tv_round"
+            app:layout_constraintVertical_bias="0.0"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:text="58th Sankei Sports Prize" />
+
+        <TextView
+            android:id="@+id/tv_type"
+            style="@style/FontForNumberBold"
+            android:layout_width="29dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="3dp"
+            android:layout_marginEnd="5dp"
+            android:background="@color/bg_type_green"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/tv_name"
+            app:layout_constraintTop_toTopOf="@+id/tv_name"
+            tools:text="GⅢ" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/bt_video"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="48dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="@color/black"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:padding="0dp"
+        android:text="@string/movie"
+        android:textColor="@android:color/white"
+        android:textSize="12.5sp"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="W, 88:95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/bt_resultOdds"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        app:rippleColor="#33AAAAAA" />
+
+    <Button
+        android:id="@+id/bt_resultOdds"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="48dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="4dp"
+        android:backgroundTint="@color/black"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:padding="0dp"
+        android:textColor="@android:color/white"
+        android:textSize="12.5sp"
+        android:textStyle="bold"
+        app:cornerRadius="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/bt_video"
+        app:layout_constraintDimensionRatio="W, 88:95"
+        app:layout_constraintEnd_toStartOf="@+id/bt_video"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/bt_video"
+        app:rippleColor="#33AAAAAA"
+        tools:text="Odds" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

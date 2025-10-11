@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                                                   xmlns:app="http://schemas.android.com/apk/res-auto"
+                                                   xmlns:tools="http://schemas.android.com/tools"
+                                                   android:layout_width="match_parent"
+                                                   android:layout_height="match_parent"
+                                                   android:background="@android:color/white"
+                                                   android:clipChildren="false"
+                                                   android:clipToPadding="false">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+                android:fillViewport="true" app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent"
+                                                           android:layout_height="wrap_content">
+
+
+            <TextView android:id="@+id/tv_titleUmaca"
+                      android:layout_width="match_parent"
+                      android:layout_height="50dp"
+                      android:background="@color/grey_background"
+                      android:gravity="center"
+                      android:text="@string/umaca"
+                      android:textColor="@color/text_primary_color"
+                      android:textSize="16sp"
+                      android:textStyle="bold"
+                      app:layout_constraintEnd_toEndOf="parent"
+                      app:layout_constraintStart_toStartOf="parent"
+                      app:layout_constraintTop_toTopOf="parent"/>
+            <TextView
+                android:id="@+id/textView77"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:letterSpacing="0.1" android:text="@string/umaca_account_number"
+                android:textColor="@color/colorPrimary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@+id/et_accountUmaca"
+                app:layout_constraintTop_toBottomOf="@+id/tv_titleUmaca"/>
+            <com.imt.test.common.ui.EditTextNoAutoFill
+                android:id="@+id/et_accountUmaca"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/height_text_field"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="40dp"
+                android:background="@drawable/bg_textbox" android:elevation="@dimen/elevation_text_field"
+                android:ems="10"
+                android:hint="@string/hint_umaca_account"
+                android:inputType="number"
+                android:maxLength="12"
+                android:paddingHorizontal="@dimen/padding_15dp"
+                android:textSize="13sp" android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView77"/>
+            <TextView
+                android:id="@+id/textView78"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:letterSpacing="0.1"
+                android:text="@string/birthday"
+                android:textColor="@color/colorPrimary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@+id/et_accountUmaca"
+                app:layout_constraintTop_toBottomOf="@+id/et_accountUmaca"/>
+            <com.imt.test.common.ui.EditTextNoAutoFill
+                android:id="@+id/et_birthdayUmaca"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/height_text_field"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_textbox"
+                android:elevation="@dimen/elevation_text_field"
+                android:ems="10"
+                android:hint="@string/hint_umaca_birthday"
+                android:inputType="number"
+                android:maxLength="8"
+                android:paddingHorizontal="@dimen/padding_15dp"
+                android:textSize="13sp" android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@+id/et_accountUmaca"
+                app:layout_constraintStart_toStartOf="@+id/et_accountUmaca"
+                app:layout_constraintTop_toBottomOf="@+id/textView78"/>
+            <TextView
+                android:id="@+id/textView79"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:letterSpacing="0.1"
+                android:text="@string/password_umaca"
+                android:textColor="@color/colorPrimary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@+id/et_accountUmaca"
+                app:layout_constraintTop_toBottomOf="@+id/et_birthdayUmaca"/>
+
+            <com.imt.test.common.ui.EditTextNoAutoFill
+                android:id="@+id/et_pinUmaca"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/height_text_field"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_textbox"
+                android:elevation="@dimen/elevation_text_field"
+                android:ems="10"
+                android:hint="@string/hint_umaca_password"
+                android:inputType="number"
+                android:maxLength="4"
+                android:paddingHorizontal="@dimen/padding_15dp"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@+id/et_accountUmaca"
+                app:layout_constraintStart_toStartOf="@+id/et_accountUmaca"
+                app:layout_constraintTop_toBottomOf="@+id/textView79" />
+
+            <Button
+                android:id="@+id/bt_registerUmaca"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/height_button" android:layout_marginTop="30dp"
+                android:backgroundTint="@color/dark_orange"
+                android:gravity="center"
+                android:letterSpacing="0.1"
+                android:text="@string/register"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@+id/et_accountUmaca"
+                app:layout_constraintStart_toStartOf="@+id/et_accountUmaca"
+                app:layout_constraintTop_toBottomOf="@+id/et_pinUmaca"/>
+
+            <TextView
+                android:id="@+id/tv_errorUmaca"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:letterSpacing="0.1"
+                android:text="@string/text_error_blank_input"
+                android:textColor="@color/bg_type_red"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_registerUmaca"
+                tools:visibility="visible"/>
+
+            <Button
+                android:id="@+id/bt_deleteUmaca"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/height_button"
+                android:layout_marginTop="5dp"
+                android:backgroundTint="@color/white"
+                android:gravity="center"
+                android:letterSpacing="0.1"
+                android:text="@string/remove"
+                android:textColor="@color/dark_orange"
+                android:textStyle="bold"
+                android:visibility="invisible"
+                app:layout_constraintEnd_toEndOf="@+id/et_accountUmaca"
+                app:layout_constraintStart_toStartOf="@+id/et_accountUmaca"
+                app:layout_constraintTop_toBottomOf="@+id/tv_errorUmaca"
+                app:strokeColor="@color/dark_orange"
+                app:strokeWidth="3dp" tools:visibility="visible"/>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cl_umacaDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="30dp"
+                android:layout_marginBottom="35dp"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/bt_registerUmaca"
+                app:layout_constraintVertical_bias="0.0">
+
+                <TextView
+                    android:id="@+id/textView76"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackgroundBorderless"
+                    android:text="@string/umaca_forgot_pin"
+                    android:textColor="@color/text_primary_color"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@+id/textView81"
+                    app:layout_constraintEnd_toEndOf="@+id/textView82"
+                    app:layout_constraintStart_toStartOf="@+id/textView82" />
+
+                <TextView
+                    android:id="@+id/textView81"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackgroundBorderless"
+                    android:text="@string/umaca_lost_card"
+                    android:textColor="@color/text_primary_color"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@+id/textView82"
+                    app:layout_constraintEnd_toEndOf="@+id/textView82"
+                    app:layout_constraintStart_toStartOf="@+id/textView82" />
+
+                <TextView
+                    android:id="@+id/textView82"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/spacing_line_6sp"
+                    android:text="@string/umaca_local_device"
+                    android:textColor="@color/text_primary_color"
+                    android:textSize="12.5sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator_registerUmaca"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:elevation="4dp"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" tools:visibility="visible"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

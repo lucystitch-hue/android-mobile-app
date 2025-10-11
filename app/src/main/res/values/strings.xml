@@ -1,0 +1,820 @@
+<resources>
+    <string name="app_name">Horse racing</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_vote">Purchase betting ticket</string>
+    <string name="menu_training_or_race">Training/Race</string>
+    <string name="menu_race_card">Race card</string>
+    <string name="menu_live">Race Live</string>
+    <string name="menu_profile">Menu</string>
+    <string name="menu_reward">Result</string>
+    <string name="menu_setting">App settings</string>
+    <string name="login_age_limit">Betting tickets are for adults to enjoy moderately after turning 20.</string>
+    <string name="login_terms_title">Terms of Use</string>
+    <string name="login_terms_agree">I have confirmed the above contents</string>
+    <string name="login_button_terms_agree">Agree</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="register_with">Register with</string>
+    <string name="register_have_account">Those who have an account</string>
+    <string name="logo">logo</string>
+    <string name="home">Home</string>
+    <string name="button_voting_online">Net vote</string>
+    <string name="button_voting_with_qr">Create voting QR</string>
+    <string name="hot_races_at_week">Featured race information for this week</string>
+    <string name="urgent_notice">Urgent notice</string>
+    <string name="booking_seat_online">Reserved seat online reservation</string>
+    <string name="login_or_register">Login/New registration</string>
+    <string name="what_is_a_reserved_seat_online_reservation">What is reserved seat online reservation?</string>
+    <string name="kaiba_catalog">Keiba Catalog</string>
+    <string name="racecourse_information">Racecourse guide</string>
+    <string name="betting_ticket_memorial">Betting ticket memorial</string>
+    <string name="sign_up">New registration</string>
+    <string name="sign_up_email">Register with email address</string>
+    <string name="verify_new_email">Verify new email address</string>
+    <string name="or">or</string>
+    <string name="sign_up_line">Register with LINE</string>
+    <string name="sign_up_google">Register with Google</string>
+    <string name="sign_up_facebook">Register with Facebook</string>
+    <string name="sign_up_twitter">Register with Twitter</string>
+    <string name="sign_up_apple">Register with Apple</string>
+    <string name="sign_up_yahoo">Register with Yahoo!</string>
+    <string name="login">Login</string>
+    <string name="login_email">Login with email address</string>
+    <string name="login_line">Login with LINE</string>
+    <string name="login_google">Login with Google</string>
+    <string name="login_facebook">Login with Facebook</string>
+    <string name="login_twitter">Login with Twitter</string>
+    <string name="login_apple">Login with Apple</string>
+    <string name="login_yahoo">Login with Yahoo!</string>
+    <string name="register_no_account">Those who do not have an account</string>
+    <string name="you_can_save_ticket">You can save the winning horse ticket purchased at the racecourse, WINS, etc. as a digital image by scanning it with your smartphone camera!</string>
+    <string name="rules_of_betting_ticket"><b>Caution</b>\n• The refund period for winning horse tickets and return tickets is 60 days.\n• Refunds cannot be made with betting ticket images.\n• The betting ticket image does not prove the purchase or ownership of your winning horse ticket.\n• Betting ticket memorials are not available for winning horse tickets purchased at T-PLACE.</string>
+    <string name="register_betting_ticket">Create\nbetting ticket image</string>
+    <string name="see_betting_ticket">See\nbetting ticket image</string>
+    <string name="link_number_title">Check/change net voting linkage information</string>
+    <string name="link_number_title_on_profile">Net voting linkage (subscriber number setting)</string>
+    <string name="club_test_net_fragment_title">Club test-Net linkage registration</string>
+    <string name="link_information_member_title">Enter registration information (1/3)</string>
+    <string name="link_services_in_use_title">Enter registration information (2/3)</string>
+    <string name="link_trigger_for_registration_title">Enter registration information (3/3)</string>
+    <string name="confirm_registration_information">Confirm registration information</string>
+    <string name="register_member_title">Register net voting linkage information</string>
+    <string name="update_member_title">Change net voting linkage information</string>
+    <string name="change_information_user_title">Check/change registration information</string>
+    <string name="input_change_information_user_title">Change registration information</string>
+    <string name="link_number_button_primary">Deselect</string>
+    <string name="link_number_button_secondary">Select</string>
+    <string name="link_number_button_select">Selected</string>
+    <string name="measures_against_addiction_such_as_gambling_of_test">◎test\'s measures against gambling addiction</string>
+    <string name="betting_tickets_are_available_after_turning_20_years_old">◎Betting tickets are available after turning 20</string>
+    <string name="copyright">Copyright © IMT Horse Racing Association All rights reserved.</string>
+    <string name="profile_title">My Page</string>
+    <string name="profile_settings">test app settings</string>
+    <string name="profile_others">Others</string>
+    <string name="title_other_feedback">Others (within 250 characters)</string>
+    <string name="member_information_title">Check/change information</string>
+    <string name="club_test_net_title">Club test-Net linkage</string>
+    <string name="notification_setting_title">Notification settings</string>
+    <string name="change_email_title">Check/change email address</string>
+    <string name="change_password_title">Change password</string>
+    <string name="faqs_title">Frequently asked questions</string>
+    <string name="notification_profile_title">test app notification</string>
+    <string name="question_list_title">Questionnaire</string>
+    <string name="inquiries_or_improvement_requests_title">Inquiries</string>
+    <string name="logout_title">App logout</string>
+    <string name="withdrawal_title">Delete app registration (withdrawal)</string>
+    <string name="user_guide_first_step_text">If you are a member of net voting, you can start net voting immediately by linking your subscriber number etc. to the test app!</string>
+    <string name="user_guide_first_step_number">① Easy login to net voting</string>
+    <string name="title_popup_dialog_guide">How to use the net voting linkage function?</string>
+    <string name="content_dialog_voting_online">Please enter the subscriber number etc. for net voting (*).</string>
+    <string name="content_dialog_voting_online2">*Soku PAT, A-PAT, test Direct</string>
+    <string name="content_click_here_if_not_register">Click here if you are not registered for net voting!</string>
+    <string name="title_button_register_voting_online">New registration for net voting</string>
+    <string name="content_click_here_if_complete_voting_online">Click here if you are already registered for net voting!</string>
+    <string name="content_when_skip_login_failed">The subscriber number, PIN, or P-ARS number is incorrect.\nPlease check and enter again.</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="forward">Forward</string>
+    <string name="user_guide_second_step_number">② Race video live streaming</string>
+    <string name="user_guide_second_step_text">\nLive streaming of all test races!\nYou can watch the race anytime on your device!\n</string>
+    <string name="user_guide_third_step_number">③ Betting ticket memorial</string>
+    <string name="user_guide_third_step_text">You can save memorable betting tickets purchased at racecourses, WINS, etc. as betting ticket images by scanning them with your device\'s camera!</string>
+    <string name="hello">Hello!</string>
+    <string name="finished">Finished</string>
+    <string name="content_button_input_num">Enter subscriber number etc.</string>
+    <string name="register_pat_now">New registration for Soku PAT</string>
+    <string name="close">Close</string>
+    <string name="stop">Stop</string>
+    <string name="register_next">Continue creating</string>
+    <string name="done_show_dialog_again">Do not show this screen again</string>
+    <string name="ongoing_race">Race information</string>
+    <string name="date_feb_18">2/18(Sat)</string>
+    <string name="date_feb_19">2/19(Sun)</string>
+    <string name="tokyo">Tokyo</string>
+    <string name="hanshin">Hanshin</string>
+    <string name="kokura">Kokura</string>
+    <string name="name_last_name">Name (last name, first name)</string>
+    <string name="name_kanji">Name (Kanji)</string>
+    <string name="name_furigana">Name (Furigana)</string>
+    <string name="day_or_birth">Date of birth</string>
+    <string name="mail_address">Email address</string>
+    <string name="mail_address_for_confirmation">Email address (for confirmation)</string>
+    <string name="password_information">Password</string>
+    <string name="confirm_password_information">Password (for confirmation)</string>
+    <string name="post_code_information_member">Postal code</string>
+    <string name="gender">Gender</string>
+    <string name="profession">Profession</string>
+    <string name="horse_racing_start_year_information_member">Year you became interested in horse racing</string>
+    <string name="next_information">Next</string>
+    <string name="surname">Last name</string>
+    <string name="name_information_member">First name</string>
+    <string name="num_register">Subscriber number (user number)</string>
+    <string name="rule_of_num_register">8-digit number specified by test</string>
+    <string name="rule_of_code_club_test_net">(4 to 8-digit alphanumeric characters set by the customer)</string>
+    <string name="p_ars_num">P-ARS number</string>
+    <string name="rule_of_p_ars_num">4-digit number specified by test</string>
+    <string name="text_error_blank_input">This item is required</string>
+    <string name="text_error_invalid_input">The information entered is incorrect</string>
+    <string name="id_num">PIN</string>
+    <string name="code_club_test_net">Club test-Net code</string>
+    <string name="rule_of_id_num">4-digit number set by the customer</string>
+    <string name="register">Register</string>
+    <string name="remove">Delete</string>
+    <string name="change">Change</string>
+    <string name="update">Update</string>
+    <string name="name">Name</string>
+    <string name="seimei">Furigana</string>
+    <string name="birthday">Date of birth</string>
+    <string name="email">Email address</string>
+    <string name="post_code">Postal code</string>
+    <string name="password_regist">Password</string>
+    <string name="sex">Gender</string>
+    <string name="job">Profession</string>
+    <string name="horse_racing_start_year">Year you became interested in horse racing</string>
+    <string name="have_ever_purchased_a_betting_ticket">Have you ever purchased a betting ticket for Central Horse Racing (test)?</string>
+    <string name="what_made_you_decide_to_join_TEST">What made you decide to participate in Central Horse Racing (test)?</string>
+    <string name="services_in_use">Have you ever purchased a betting ticket for Central Horse Racing (test)?\n(multiple answers allowed)</string>
+    <string name="trigger_for_registration">What made you decide to participate in Central Horse Racing (test)?\n(multiple answers allowed)</string>
+    <string name="how_to_spend_your_holidays">How you spend your holidays,\nwhat you are interested in</string>
+    <string name="surname_information_member">Sei</string>
+    <string name="may_information_member">Mei</string>
+    <string name="choice">Choice</string>
+    <string name="interested">What leisure activities do you do or are you interested in on your holidays? (multiple answers allowed)</string>
+    <string name="qr_code">QR code</string>
+    <string name="booking_seat">Reserved seat reservation</string>
+    <string name="id_user">Logged in email address</string>
+    <string name="id_user_string">1234567890123456789012345</string>
+    <string name="disconnect">Unlink</string>
+    <string name="people_have_many_number">Those who have multiple numbers</string>
+    <string name="description_people_have_many_number">Please enter the first priority number.\nIf you want to switch, please register multiple numbers from the following, and then switch from My Page before using.</string>
+    <string name="register_many_time">Multiple registration</string>
+    <string name="todo">TODO</string>
+    <string name="title_button_link_another_id">Link with another subscriber number</string>
+    <string name="scan_left_qr_code">Please align with the left QR</string>
+    <string name="scan_right_qr_code">Please align with the right QR</string>
+    <string name="TEST_news">test News</string>
+    <string name="TEST_all_news">All news</string>
+    <string name="notification_title">Notification list</string>
+    <string name="notification_title_tab1">Important notices</string>
+    <string name="notification_title_tab2">Deals and notices</string>
+    <string name="event_announcement">Notices regarding events</string>
+    <string name="event_race_cancellation">Notice of race cancellation</string>
+    <string name="race_notice">Race information</string>
+    <string name="race_cancellation">Scratch</string>
+    <string name="race_exclusion">Race exclusion</string>
+    <string name="race_jockey_change">Jockey change</string>
+    <string name="race_departure_time_change">Departure time change</string>
+    <string name="race_status_change">Track condition change</string>
+    <string name="race_weather_change">Weather change</string>
+    <string name="race_refund">GI refund</string>
+    <string name="information_horse_notice">Running horse information</string>
+    <string name="information_race_registered_horse">GI registered horses</string>
+    <string name="information_race_runners">GI runners</string>
+    <string name="information_frame_order">GI frame order confirmed</string>
+    <string name="test_notification">Notice list from test</string>
+    <string name="test_notification_detail">Notice from test</string>
+    <string name="change_email_screen_title">Change email address</string>
+    <string name="change_email_screen_title_new">Check/change email address</string>
+    <string name="change_password_screen_title">Change password</string>
+    <string name="notification_read_all"><u>Mark all as read</u></string>
+    <string name="key_read_all">read all</string>
+    <string name="sharepref_notification">NotiSharedPref</string>
+    <string name="key_notification">NotiList</string>
+    <string name="sign_out_title">App logout</string>
+    <string name="sign_out_description">Are you sure you want to log out?</string>
+    <string name="sign_out_text">Log out</string>
+    <string name="title_dialog_withdrawal">App withdrawal</string>
+    <string name="sure_you_want_to_leave">Are you sure you want to withdraw?</string>
+    <string name="notes_title_dialog">Notes</string>
+    <string name="notes_dialog">All saved betting ticket memorial contents will be lost. It is not recoverable.\nSample description Sample description Sample</string>
+    <string name="reason_for_withdrawal">Reason for withdrawal</string>
+    <string name="button_withdrawal">Delete (withdraw)</string>
+    <string name="button_close_withdrawal">Cancel</string>
+    <string name="key_user_info">UserInfo</string>
+    <string name="sharepref_user_info">UserInfoSharedPref</string>
+    <string name="not_accept_votting">We are not accepting voting applications</string>
+    <string name="votting_closed">Voting is currently closed.</string>
+    <string name="invalid_qr_code">Invalid QR code</string>
+    <string name="cannot_connect_to_server">Cannot connect to server</string>
+    <string name="regist_qr_code_success">QR code registration successful</string>
+    <string name="race_conditions">Weather, track condition, change information</string>
+    <string name="done">Done</string>
+    <string name="shoot">Create</string>
+    <string name="button_seen_ticket">See betting ticket image</string>
+    <string name="title_result_scan_qr_code">Betting ticket image\ncreated!</string>
+    <string name="content_result_scan_qr_code">You can check the registered betting tickets at any time</string>
+    <string name="title_scan_qr_guide_1">Betting ticket image creation procedure ①</string>
+    <string name="title_scan_qr_guide_2">Betting ticket image creation procedure ②</string>
+    <string name="title_dialog_error">QR reading error</string>
+    <string name="content_scan_left_qr_guide">First, please align the camera guideline with the left QR and read it</string>
+    <string name="content_scan_right_qr_guide">Next, please align the camera guideline with the right QR and read it</string>
+    <string name="forgot_password"><u>Forgot your password?</u></string>
+    <string name="resetting_password">Reset password</string>
+    <string name="password">Password</string>
+    <string name="click_first_timer">Click here for first-time installers</string>
+    <string name="forgot_password_normal">Forgot your password?</string>
+    <string name="resend_code">If you do not receive the email</string>
+    <string name="send_verification_code">Verification code sent</string>
+    <string name="check_email_for_code">Please check the email you received and enter the verification code.</string>
+    <string name="twenty_and_over">Betting tickets are for adults to enjoy moderately after turning 20</string>
+    <string name="enter_verification_code">Enter verification code</string>
+    <string name="verification_code">Verification code</string>
+    <string name="send_code">Send</string>
+    <string name="register_with_email">Register with email address</string>
+    <string name="send_reset_email">Send reset email</string>
+    <string name="settings_text">Important notifications regarding system maintenance and horse racing events will be sent to all users regardless of their settings.</string>
+    <string name="information_highlights">Highlights of the week</string>
+    <string name="information_race_horse_weight">GI horse weight</string>
+    <string name="menu_app_links">Information menu</string>
+    <string name="hold">Save</string>
+    <string name="preserve">Save</string>
+    <string name="TEST_noti">Notice list from test</string>
+    <string name="verify_resend_code">Resend</string>
+    <string name="verify_code_text">Please check the email you received and enter the verification code.</string>
+    <string name="old_email">Current email address</string>
+    <string name="new_email">New email address</string>
+    <string name="notes_change_email">We will send a verification code to change your email address</string>
+    <string name="input_verify_code">Enter verification code</string>
+    <string name="verify_code_6_chars">Verification code (6-digit number)</string>
+    <string name="guide_get_verify_code">Please check the email you received and enter the verification code.</string>
+    <string name="guide_get_verify_code_when_have_email">Please check your registered email and enter the verification code you received.</string>
+    <string name="dont_get_email">If you do not receive the email</string>
+    <string name="resent">Resend</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="rule_new_password">Please enter 8 to 16 digits using uppercase letters, lowercase letters, and numbers</string>
+    <string name="confirm_new_password">New password (for confirmation)</string>
+    <string name="notes_change_password">We will send a verification code to change your password</string>
+    <string name="test_notification_settings">Notice from test</string>
+    <string name="privacy_terms"><![CDATA[
+<p><strong>test App Privacy Policy</strong></p>
+<p>&nbsp;</p>
+<p>The IMT Horse Racing Association (hereinafter referred to as "test") has established the following privacy policy regarding the handling of personal information (meaning personal information as defined in Article 2, Paragraph 1 of the Act on the Protection of Personal Information (Act No. 57 of 2003; hereinafter referred to as the "Personal Information Protection Act")) of users of the test app (hereinafter referred to as the "app") in the operation of the app, and will make every effort to protect personal information related to the app.</p>
+<p>&nbsp;</p>
+<p><strong>1. Compliance with laws and regulations</strong></p>
+<p>test will comply with laws and other norms regarding personal information in handling the personal information of users.</p>
+<p>&nbsp;</p>
+<p><strong>2. Acquisition of personal information</strong></p>
+<p>test will acquire and, if necessary, record information entered by users into electronic media, etc. when registering for the app (hereinafter referred to as "personal information").</p>
+<p>&nbsp;</p>
+<p><strong>3. Purpose of use of personal information</strong></p>
+<p>test will use the personal information acquired from users for the following purposes.</p>
+<p>(1) Providing information to users regarding the app, responding to inquiries, and performing other tasks related to the app</p>
+<p>(2) Data analysis, analysis, etc. for service improvement and new service development of the app</p>
+<p>(3) Creation of statistical data for marketing, sales promotion, product/service planning, etc. as part of test\'s business activities</p>
+<p>&nbsp;</p>
+<p><strong>4. Consignment of handling of personal information</strong></p>
+<p>test will entrust all or part of the handling of personal information to a consignee that test recognizes as meeting a sufficient level of personal information protection, to the extent necessary to achieve the purpose of use. In this case, we will appropriately conclude a contract with the consignee and supervise the business of the said consignee.</p>
+<p>&nbsp;</p>
+<p><strong>5. Provision of personal information to third parties</strong></p>
+<p>test will not provide users\' personal information to third parties. However, this does not apply in the following cases.</p>
+<p>(1) When the user has agreed to the provision of personal information</p>
+<p>(2) When providing personal information to the extent necessary for business execution to a business consignee specified in "4. Consignment of handling of personal information"</p>
+<p>(3) When requested to provide based on the provisions of laws and regulations or other equivalent provisions</p>
+<p>(4) When a request for information provision from a national agency, etc. is made for the implementation of affairs stipulated by the laws and regulations under the jurisdiction of the said agency, etc., and cooperation with test is necessary for the proper execution of the said affairs, and there is a risk that obtaining the consent of the user himself/herself will hinder the execution of the said affairs</p>
+<p>(5) When it is necessary for the protection of human life, body or property and it is difficult to obtain the consent of the user himself/herself</p>
+<p>&nbsp;</p>
+<p><strong>6. Disclosure request, suspension of use, etc. of personal information</strong></p>
+<p>test will accept requests for disclosure, suspension of use, etc. from the person himself/herself regarding the personal information of the user held by test.</p>
+<p>&nbsp;</p>
+<p><strong>7. Contact for inquiries regarding personal information</strong></p>
+<p>test will publish on the test website how to make inquiries, requests for disclosure, etc. regarding personal information.</p>
+<p>&nbsp;</p>
+<p><strong>8. Revision of personal information protection policy</strong></p>
+<p>test will change this privacy policy as appropriate. When making changes, we will announce them on the test website, etc.</p>
+]]>
+    </string>
+    <string name="usage_policy"><![CDATA[
+<p><strong>Article 1 (Terms of Use)</strong></p>
+<p>1. The test App Terms of Use (hereinafter referred to as "these Terms") shall stipulate the conditions for the provision and use of the test App service (hereinafter referred to as "this Service") provided by the IMT Horse Racing Association (hereinafter referred to as "test").</p>
+<p>2. These Terms shall apply to all relationships related to the use of this Service between the user (meaning an individual who has been registered to use this Service based on the provisions of Article 4, and the same shall apply hereinafter) and test, and the user must agree to these Terms in order to use this Service.</p>
+<p>3. The rules for use stipulated by test on this Service shall also constitute a part of these Terms regardless of their name, and the user shall consent to this. The user shall also comply with laws and regulations and the regulations of test.</p>
+<p>4. test may change these Terms. In this case, the user must agree to the changed terms in order to use this Service.</p>
+<p>5. When changing these Terms pursuant to the provisions of the preceding paragraph, test shall set the effective date of the change of these Terms, and shall publicize the contents of the changed terms and their effective date by posting on this Service or the test website, etc., or by other appropriate methods.</p>
+<p>6. The user shall be deemed to have agreed to the change of these Terms by using this Service after the effective date of the changed Terms.</p>
+<p>&nbsp;</p>
+<p><strong>Article 2 (Provision of Services, etc.)</strong></p>
+<p>1. test shall provide information, etc. regarding Central Horse Racing sponsored by test in this Service.</p>
+<p>2. test shall provide this Service via the Internet.</p>
+<p>3. test shall restrict the use of some functions of this Service for users under the age of 20. The functions that are restricted for users under the age of 20 shall be posted on this Service.</p>
+<p>4. test may suspend this Service without prior notice to the user in the event of system maintenance, natural disasters, fires, power outages, communication congestion, communication failures, computer failures, unauthorized access from third parties, computer virus infections, wars, disturbances, riots, commotions, labor disputes, or other unavoidable circumstances.</p>
+<p>5. test may add, change, or delete the contents of this Service without prior notice as necessary.</p>
+<p>&nbsp;</p>
+<p><strong>Article 3 (Usage Fee)</strong></p>
+<p>1. The fee for registering and using this Service is free. The user shall prepare all communication equipment, software, communication environment, and all other equipment necessary for using this Service at his/her own expense and responsibility.</p>
+<p>&nbsp;</p>
+<p><strong>Article 4 (Usage Registration)</strong></p>
+<p>1. In order to use this Service, the applicant for use (meaning an individual who wishes to use this Service, and the same shall apply hereinafter) must accept the contents of these Terms and complete the registration procedure prescribed by test.</p>
+<p>2. The applicant for use shall register the following items in the registration procedure.</p>
+<p>(1) Date of birth</p>
+<p>(2) Email address</p>
+<p>(3) Postal code</p>
+<p>(4) Gender</p>
+<p>(5) Profession</p>
+<p>(6) Horse racing history</p>
+<p>(7) Password required for personal authentication when using the service</p>
+<p>3. test shall confirm the items in each of the preceding paragraphs registered by the applicant for use, and if it is recognized that the applicant does not fall under any of the items in each of the following paragraphs, it shall attach a registration number to identify the individual and accept the registration of the applicant for use.</p>
+<p>4. test shall not accept the registration of an applicant for use if it is found that the applicant falls under any of the following.</p>
+<p>(1) A person whose registration information (including cases where it has been changed pursuant to Article 9, hereinafter referred to as "registration information") contains false information, errors, or omissions</p>
+<p>(2) Corporations/organizations</p>
+<p>&nbsp;</p>
+<p><strong>Article 5 (Notification from test)</strong></p>
+<p>1. test shall notify the user of necessary matters (including service announcements and information on Central Horse Racing) by posting on this Service, notification function, or email from the time the registration for this Service is completed.</p>
+<p>2. The contents of the notification from test shall take effect from the time they are posted on this Service, sent by the notification function, or sent by email.</p>
+<p>3. The user may cancel the notification in paragraph 1 by setting the notification cancellation on this Service. However, important notifications regarding the operation of this Service may be notified regardless of the said setting.</p>
+<p>&nbsp;</p>
+<p><strong>Article 6 (Campaigns, Questionnaires, etc.)</strong></p>
+<p>1. test shall conduct campaigns, questionnaires, etc. for users as part of the service from time to time, and test shall use the answers for the improvement of this Service, etc.</p>
+<p>&nbsp;</p>
+<p><strong>Article 7 (Service Provision Area)</strong></p>
+<p>1. The provision area of this Service shall be limited to VN</p>
+<p>&nbsp;</p>
+<p><strong>Article 8 (Linkage with Other Services)</strong></p>
+<p>1. The user may use other services provided by test and services provided by others (hereinafter collectively referred to as "other services") through the linkage function of this Service. The scope of provision of other services shall be stipulated separately.</p>
+<p>2. When the user uses other services using the linkage function of this Service, the user shall use them at his/her own responsibility after accepting these Terms and the terms of use of other services.</p>
+<p>3. The contents and terms of use of other services shall be as stipulated by each other service.</p>
+<p>4. If any trouble occurs in this Service or its linkage function, the user shall use other services without going through this Service. In this case, test shall not be liable for any damage caused to the user or a third party due to the trouble of this Service or its linkage function.</p>
+<p>&nbsp;</p>
+<p><strong>Article 9 (Change of Registration Information)</strong></p>
+<p>1. If there is a change in the registration information, the user shall promptly perform the change procedure in the manner prescribed by test.</p>
+<p>2. test shall not be liable for any damage caused to the user due to the failure to perform the change procedure.</p>
+<p>&nbsp;</p>
+<p><strong>Article 10 (User\'s Responsibility)</strong></p>
+<p>1. The user shall be fully responsible for the use and management of the registration information when using this Service (including the case of using other services through the linkage function of Article 8, and the same shall apply hereinafter).</p>
+<p>2. The user shall be responsible for all acts performed using this Service and their results, regardless of whether the user performed the said acts himself/herself, and test shall not be liable for any damage caused to the said user or a third party.</p>
+<p>3. The user may not transfer, sell, change the name of, set a pledge on, or otherwise provide as collateral the rights held as a user to a third party.</p>
+<p>&nbsp;</p>
+<p><strong>Article 11 (Deletion of Information)</strong></p>
+<p>1. If the data accumulated by the user in this Service exceeds the prescribed period or capacity, test may delete part or all of the said data without prior notice to the user.</p>
+<p>2. For reasons of operation and maintenance of this Service, we may delete part or all of the information such as documents, programs, and data accumulated in this Service without prior notice to the user.</p>
+<p>3. test shall not be liable for any damage caused to the said user or a third party as a result of the measures taken in the preceding two paragraphs.</p>
+<p>&nbsp;</p>
+<p><strong>Article 12 (Temporary Suspension of Use Registration)</strong></p>
+<p>1. test may suspend the use of this Service by the user without obtaining the user\'s consent if any of the following apply.</p>
+<p>(1) When contact cannot be made by the registered email address</p>
+<p>(2) When test deems it to be highly urgent</p>
+<p>2. test shall not be liable for any damage caused to the user or a third party as a result of the user being unable to use the service due to the measures taken in the preceding paragraph.</p>
+<p>&nbsp;</p>
+<p><strong>Article 13 (Other Disclaimers)</strong></p>
+<p>1. test shall not be liable for any damage caused to the user or a third party due to the inability to provide this Service due to interruption, addition, change, deletion, etc. of this Service, delay in the provision of information, etc. by this Service, errors in the program/system of this Service, or other use of this Service, regardless of whether test could have foreseen it. However, this shall not apply if the said damage was caused by the intentional or gross negligence of test.</p>
+<p>2. test shall not be liable for any damage caused to the user or a third party due to a change of model of the smartphone, tablet, etc. used by the user, failure of the line/communication, computer virus infection, etc., regardless of whether test could have foreseen it.</p>
+<p>3. test shall not be liable for any damage suffered by the person himself/herself or a third party due to the fact that the applicant for use was not accepted for use registration pursuant to Article 4, Paragraph 4, or that the user\'s use registration was canceled pursuant to Article 16.</p>
+<p>&nbsp;</p>
+<p><strong>Article 14 (Attribution of Intellectual Property Rights, etc.)</strong></p>
+<p>1. The intellectual property rights (copyright, design right, patent right, utility model right, trademark right, etc.), portrait rights, publicity rights, and all other personal rights and ownership rights and other property rights (hereinafter collectively referred to as "rights") of all content related to this Service, such as information and programs provided by test in this Service, shall belong to test or a third party that holds the said rights, and no rights shall be transferred to the user by the permission to use this Service.</p>
+<p>2. The user may not use or publish the data obtained through this Service by any method such as reproduction, modification, adaptation, broadcasting, cable transmission, the Internet, editing, publishing, screening, performance, distribution, or sale, beyond the scope of private use permitted by the Copyright Act. However, this shall not apply when using the function of posting on the Internet using the SNS share button provided by this Service (hereinafter referred to as the "posting function") or when approved by test.</p>
+<p>3. The user must be careful not to infringe on the rights of third parties other than test by using the posting function.</p>
+<p>4. The user shall be deemed to have agreed to the following matters by using the posting function.</p>
+<p>(1) That test will use the information presented by the posting function for the introduction of this Service and test\'s services in general</p>
+<p>(2) That the said information will be posted on this Service, the test website, and various other media used by test (however, limited to those for which measures have been taken so that the user cannot be identified)</p>
+<p>(3) That in the matters listed in the preceding two items and other matters in which test uses the said information, the user permits the use of the said information free of charge, and does not exercise any rights regarding the use of the said information against test.</p>
+<p>&nbsp;</p>
+<p><strong>Article 15 (Prohibited Acts)</strong></p>
+<p>1. The user is prohibited from performing the following acts when using this Service.</p>
+<p>(1) Acts that infringe or may infringe on the rights of test or a third party</p>
+<p>(2) Business activities using this Service, acts for the purpose of profit, and acts for the purpose of preparing for them</p>
+<p>(3) Acts that lead to or may lead to crime</p>
+<p>(4) Acts of using this Service by impersonating another person</p>
+<p>(5) Acts that interfere with the operation of this Service, such as the operation of this Service</p>
+<p>(6) Acts of damaging the system or data of this Service</p>
+<p>(7) Acts of altering or deleting information accessible through this Service</p>
+<p>(8) Acts of transmitting harmful computer programs, etc., or placing them in a state where others can receive them</p>
+<p>(9) Acts that have a negative impact on the system of this Service for any reason</p>
+<p>(10) Acts that cause significant inconvenience to the use of other users for any reason</p>
+<p>(11) In addition to the preceding items, acts that violate laws, these Terms, or public order and morals, acts that interfere with the operation of the service, acts that damage the credibility of test or infringe on the property of test, or acts that cause disadvantage to a third party or test</p>
+<p>2. The user is prohibited from performing the following acts when using the iPhone app (hereinafter referred to as the "iPhone app").</p>
+<p>(1) Acts of analyzing program logic such as reverse engineering of the iPhone app</p>
+<p>(2) Acts of analyzing the interface between the iPhone app and the server</p>
+<p>(3) Acts of accessing the iPhone app server from other than the iPhone app</p>
+<p>(4) Acts of duplicating or modifying the iPhone app</p>
+<p>(5) Acts of using data obtained by the iPhone app in other programs</p>
+<p>3. The user shall not perform the following acts when using the Android app (hereinafter referred to as the "Android app").</p>
+<p>(1) Acts of analyzing program logic such as reverse engineering of the Android app</p>
+<p>(2) Acts of analyzing the interface between the Android app and the server</p>
+<p>(3) Acts of accessing the Android app server from other than the Android app</p>
+<p>(4) Acts of duplicating or modifying the Android app</p>
+<p>(5) Acts of using data obtained by the Android app in other programs</p>
+<p>&nbsp;</p>
+<p><strong>Article 16 (Cancellation of Use Registration)</strong></p>
+<p>1. If a user wishes to cancel his/her use registration, he/she shall perform the procedure in the manner prescribed by test.</p>
+<p>2. test may cancel the use registration of a user if the user falls under any of the following.</p>
+<p>(1) When it is found that the user falls under any of the items in Article 4, Paragraph 4</p>
+<p>(2) When the user does not use this Service for 3 years from the day after the last day of use</p>
+<p>(3) When the user has committed the prohibited acts in the preceding article</p>
+<p>(4) When test becomes aware of the death of the user</p>
+<p>(5) When there is a request from the user to suspend the use of the registration information</p>
+<p>&nbsp;</p>
+<p><strong>Article 17 (Personal Information, etc.)</strong></p>
+<p>1. test shall handle the items listed in Article 4, Paragraph 2 (1) to (6) of the registration information as personal information appropriately. The handling method shall be as stipulated in the test App Privacy Policy.</p>
+<p>2. test may aggregate and analyze the attributes of users for the improvement of this Service, the development of new services, marketing, sales promotion, etc., and create statistical materials after processing them so that individuals cannot be identified or specified.</p>
+<p>3. test may provide statistical materials to business partners, etc. after taking necessary measures such as confidentiality.</p>
+<p>4. When test uses the information contained in the registration information among the answers obtained in the questionnaire, etc. of Article 6, it shall be used in accordance with the preceding three paragraphs.</p>
+<p>&nbsp;</p>
+<p><strong>Article 18 (Secrecy of Communications)</strong></p>
+<p>1. test shall protect the secrecy of communications of users, and shall not disclose it to others except when required to be disclosed by law or when the user has consented to the disclosure.</p>
+<p>2. test may aggregate and analyze the service usage records of users, create statistical materials, and use them for the execution of business such as the development of new services. In addition, test may provide statistical materials to business partners, etc.</p>
+<p>&nbsp;</p>
+<p><strong>Article 19 (Jurisdictional Court)</strong></p>
+<p>1. If a user causes damage to test through the use of this Service, test may claim damages against the user.</p>
+<p>2. If a dispute arises between the user and test, both parties shall consult in good faith, but if it is still not resolved, the Tokyo Summary Court or the Tokyo District Court shall be the exclusive jurisdictional court of the user and test, depending on the amount of the lawsuit.</p>
+<p>&nbsp;</p>
+<p><strong>Article 20 (Termination of Service)</strong></p>
+<p>1. test may terminate all or part of this Service without prior notice to the user.</p>
+<p>2. test shall not be liable for any damage to the user or a third party caused by the termination of all or part of this Service pursuant to the preceding paragraph.</p>
+<p>&nbsp;</p>
+<p><strong>Article 21 (Governing Law)</strong></p>
+<p>1. The governing law regarding this Service and these Terms shall be International law.</p>
+]]>
+    </string>
+    <string name="registered_email">We will send a verification code to your registered email address</string>
+    <string name="email_hint">****@****.com</string>
+    <string name="birthday_selection">Please enter your date of birth to confirm your registration information</string>
+    <string name="confirm">Confirm</string>
+    <string name="verification_2_step">Two-step verification with your email address is required to use the app.\nWe will send a verification code to the email address you entered, so please change your email reception settings so that you can receive emails from "@localhost".\nPossible reasons for not receiving the verification email include "incorrect email address entered" and "sorted into the spam folder".
+    </string>
+    <string name="verification_2_step_profile">Two-step verification with your new email address is required to change your email address.\nWe will send a URL to the email address you entered, so please change your email reception settings so that you can receive emails from "@localhost".\nPossible reasons for not receiving the verification email include "incorrect email address entered" and "sorted into the spam folder".
+    </string>
+    <string name="date_effective">June 1, 2023</string>
+    <string name="test_terms">test App Terms of Use</string>
+    <string name="race_history_search">Race result\nsearch</string>
+    <string name="horse_search">Racehorse search</string>
+    <string name="horse_running_this_week">This week\'s\nrunning horse search</string>
+    <string name="jockey_directory">Jockey data</string>
+    <string name="trainer_directory">Trainer data</string>
+    <string name="reading">Reading</string>
+    <string name="race_cource_info">Racecourse guide</string>
+    <string name="beginner_guide">Horse racing\nbeginner\'s guide</string>
+    <string name="password_new">New password</string>
+    <string name="password_confirm">New password (for confirmation)</string>
+    <string name="reset">Reset</string>
+    <string name="app_withdrawal_title_fragment">Delete app registration (withdrawal)</string>
+    <string name="app_withdrawal_warning_1">If you delete (withdraw) your app registration, all your information and all data such as betting ticket memorials will be lost and cannot be recovered.</string>
+    <string name="app_withdrawal_title_1">Please cooperate with the questionnaire</string>
+    <string name="app_withdrawal_question_1">Please tell us the reason for deleting (withdrawing) your app registration (multiple answers)</string>
+    <string name="app_withdrawal_question_2">Please tell us what functions and content you would like to see in the test app (within 250 characters)</string>
+    <string name="app_withdrawal_warning_2">Are you sure you want to delete (withdraw)?</string>
+    <string name="test_privacy_policy">test App Privacy Policy</string>
+    <string name="horse_racing_info_link">Horse racing information link</string>
+    <string name="data_on_device">Image data, etc. registered in the image saving function of this service</string>
+    <string name="hashtag">#testApp #BettingTicketMemorial</string>
+    <string name="movie">Video</string>
+    <string name="result">Result</string>
+    <string name="odds">Odds</string>
+    <string name="delete">Delete</string>
+    <string name="notes_confirmation">It may take a few minutes to receive the email.</string>
+    <string name="notes_confirmation_cont">Please check if it has been classified into the spam folder of your mailbox.\nIf you have set reception permission settings or specified reception settings,\nplease register the email from no_reply@localhost in the permission address (reception list).</string>
+    <string name="set_new_password">Reset password</string>
+    <string name="questionnaires_title">Please tell us about your use of the test app</string>
+    <string name="questionnaires_content">Thank you for using the test app.
+        \n\nTo provide a better app, please tell us about your usage and opinions.
+        \n\nPlease answer a simple questionnaire that can be completed in 3 minutes.
+    </string>
+    <string name="questionnaires_deadline">Response deadline: 23:59 at the end of April 2024</string>
+    <string name="questionnaires_accept">Answer the questionnaire</string>
+    <string name="default_notification_channel_id">testAPPNotification\n</string>
+    <string name="inquiries_or_improvement_requests_fragment_content">Please enter inquiries that require individual answers, problem reports, etc.</string>
+    <string name="name_inquiries_or_improvement_requests">Name</string>
+    <string name="start_inquiries_or_improvement_requests">*</string>
+    <string name="note_email_last_inquiries_or_improvement_requests">Please enter your registered or reply email address</string>
+    <string name="category">Category</string>
+    <string name="content_of_inquiry">Content of inquiry</string>
+    <string name="device_using">Device you are using</string>
+    <string name="os_using">OS you are using</string>
+    <string name="terminal_name">Terminal name (model/model number)</string>
+    <string name="version_app">App version</string>
+    <string name="note_inquiries_or_improvement_requests">*After sending from the form, an automatic reply email will be sent. If you do not receive the automatic reply email, it may be due to "incorrect email address", "sorted into the spam folder", or "rejection of emails sent from a PC (for mobile phones)". \n*We may not be able to answer depending on the content of the inquiry.</string>
+    <string name="title_result_section">I want to know the betting ticket!</string>
+    <string name="title_ticket_type">Types of betting tickets</string>
+    <string name="title_ticket_buy_online_section">You can buy betting tickets online!</string>
+    <string name="bt_internet_purchase">Purchase by internet voting</string>
+    <string name="bt_qr">Create a voting QR\nand purchase</string>
+    <string name="bt_mark">Fill out a mark card\nand purchase</string>
+    <string name="bt_machine_cash">Operation of vending machine\n(cash)</string>
+    <string name="bt_cashless_purchase">Purchase betting tickets\ncashlessly</string>
+    <string name="bt_machine_cashless">Operation of vending machine\n(cashless)</string>
+    <string name="bt_terminology">Horse racing terminology dictionary</string>
+    <string name="bt_seminar">Beginner\'s seminar</string>
+    <string name="bt_catalogue">Keiba Catalog</string>
+    <string name="title_racetracks_winds_section">You can buy betting tickets at racecourses and WINS!</string>
+    <string name="title_buy_with_cash">Purchase with cash</string>
+    <string name="title_buy_cashless">Purchase cashlessly</string>
+    <string name="title_racing_section">Tell me! Horse racing</string>
+    <string name="photo_saved">Image saved</string>
+    <string name="text_copied">Copied</string>
+    <string name="overseas_races">Featured overseas race information</string>
+    <string name="hashtag_facebook">#testApp #BettingTicketMemorial #BettingTicket #HorseRacing</string>
+    <string name="save_to_device">Save image to device</string>
+    <string name="great_deals">Great deals</string>
+    <string name="content_urgent_notice">The horse racing event tomorrow [March 18 (Saturday)] (2nd Nakayama Race 7th day, 1st Hanshin Race 11th day, 2nd Chukyo Race 3rd day) will be affected by the stable staff spring strike, so we will cancel the Friday night sale and Saturday early morning sale (from 18:30 on Friday to 9:00 on Saturday). \nIn addition, we will inform you on the test website, etc. as soon as it is decided whether or not the horse racing will be held tomorrow.</string>
+    <string name="beginner_guide_fragment_title">Horse racing beginner\'s guide</string>
+    <string name="new_password_incorrect">Please make sure that the confirmation password matches the new password</string>
+    <string name="new_password_correct_current_pwd">Please make sure that the new password does not match the current password</string>
+    <string name="birthday_hidden">****Year**Month**Day</string>
+    <string name="password_hidden">****</string>
+    <string name="email_key">email</string>
+    <string name="userId_key">userId</string>
+    <string name="valid_email">Invalid email address format.</string>
+    <string name="valid_password">Password cannot be blank.</string>
+    <string name="invalid_email_address">Invalid email address</string>
+    <string name="please_input_email">Please enter your email address</string>
+    <string name="invalid_birthday">Invalid birthday</string>
+    <string name="rule_of_password">Uppercase letters, lowercase letters, numbers 8-16 digits</string>
+    <string name="cant_skip_loggin">Cannot skip login because account is not registered</string>
+    <string name="single_or_multiple_win">Win/Place</string>
+    <string name="photo_not_saved">Couldn\'t save photo</string>
+    <string name="no_notification">No notification to show</string>
+    <string name="registered_user_section">Click here for registered users</string>
+    <string name="your_registered_email">Registered email address</string>
+    <string name="password_hint">Uppercase letters, lowercase letters, numbers 8-16 digits</string>
+    <string name="current_version_is">Current app version</string>
+    <string name="otp_code_resent">Resent!</string>
+    <string name="connection_error">Communication failed. Please try again in a place with good reception.</string>
+    <string name="no_internet">Please make sure your device is connected to the internet</string>
+    <string name="click_to_scan">Tap here to scan!</string>
+    <string name="online_voting_button">For net voting members\nEnter subscriber number etc.</string>
+    <string name="online_voting_new_member">For those not registered for net voting\nNew registration for net voting</string>
+    <string name="select_birth_year">Please select your birth year.</string>
+    <string name="select_birth_month">Please select your birth month.</string>
+    <string name="select_birth_day">Please select your birthday.</string>
+    <string name="select_gender">Please select your gender.</string>
+    <string name="enter_postal_code">The entered postal code does not exist.</string>
+    <string name="select_occupation">Please select your occupation.</string>
+    <string name="select_horse_racing_year">Please select the year you became interested in horse racing.</string>
+    <string name="enter_password">Please enter your password.</string>
+    <string name="confirm_password_register">Please confirm your password.</string>
+    <string name="passwords_not_match">The password and confirmation password do not match.</string>
+    <string name="only_one_pattern_is_active">Only one pattern is active</string>
+    <string name="incorrect_password_format">Incorrect password format.</string>
+    <string name="close_button">Close</string>
+    <string name="under_age_message">Persons under 20 years of age cannot use this function.</string>
+    <string name="ticket_not_on_sale_title">Outside of reception hours</string>
+    <string name="ticket_not_on_sale">Voting is currently closed.</string>
+    <string name="please_relogin_again_title">A problem has occurred.</string>
+    <string name="please_relogin_again_content">We apologize for the inconvenience, but please log out of the app once, log in again, and try again.</string>
+    <string name="test_web_contact">Opinions and requests regarding test in general</string>
+    <string name="information_title">Notices and inquiries</string>
+    <string name="app_inquiry">Inquiries about the app</string>
+    <string name="register_email_title">Enter email address</string>
+    <string name="refresh">Refresh</string>
+    <string name="password_form">Uppercase letters, lowercase letters, numbers 8-16 digits</string>
+    <string name="prompt_info_title">Sample App Authentication</string>
+    <string name="prompt_info_subtitle">Please login to get access</string>
+    <string name="prompt_info_description">Do you want to use biometric authentication?</string>
+    <string name="prompt_info_use_app_password">Use app password</string>
+    <string name="secret_key_name">biometric_sample_encryption_key</string>
+    <string name="do_not_use"><u>Do not use</u></string>
+    <string name="show_popup">Use</string>
+    <string name="title_biometric">Biometric authentication is available</string>
+    <string name="content_biometric">By using biometric authentication,\nyou can log in to the app without entering a password.</string>
+    <string name="biometric_unavailable">Biometric authentication is not available.</string>
+    <string name="biometric_touch">Login with fingerprint authentication</string>
+    <string name="biometric_face">Login with Face ID</string>
+    <string name="title_biometric_face">Face authentication is available</string>
+    <string name="content_biometric_face">By using face authentication,\nyou can log in to the app without entering a password.</string>
+    <string name="biometric_login">Login with biometric authentication</string>
+    <string name="biometric_dialog_error">
+        Biometric authentication cannot be used because the terminal setting is OFF.\nPlease check the terminal settings.
+    </string>
+    <string name="error_title">Error</string>
+    <string name="switch_biometric">Biometric authentication</string>
+    <string name="biometric_description">By using biometric authentication, you can log in to the app without entering a password.</string>
+    <string name="biometric_setting_title">Check/change biometric authentication</string>
+    <string name="settings_title_header">To change, switch ON/OFF and press the "Change" button at the bottom of the screen</string>
+    <string name="error_qr_scanning">Could not read QR. Please try again.</string>
+    <string name="unknown_sub_num"><u>*Click here if you do not know your subscriber number, etc.</u></string>
+    <string name="check_mailbox">Please check the email you received</string>
+    <string name="info_change_email">We have sent a URL to your new email address, so please check it\n\n\nIf you do not receive the email</string>
+    <string name="not_time_for_comment">We are not currently conducting a questionnaire</string>
+    <string name="withdraw_title">Delete (withdraw)</string>
+    <string name="withdraw_contetn">If you delete (withdraw) your app registration, all your information and all data such as betting ticket memorials will be lost and cannot be recovered.</string>
+    <string name="withdraw_confirm">Are you sure you want to delete (withdraw)?</string>
+    <string name="disable_biometric_info">If you turn off biometric authentication, the app will be logged out.</string>
+    <string name="disable_biometric">Turn off</string>
+    <string name="incorrect_password">Incorrect password.</string>
+    <string name="once_per_day">Changes can only be made once a day.\nPlease try again tomorrow or later</string>
+    <string name="empty_email">Please enter your email address.</string>
+    <string name="valid_email_login">Please enter a valid email address.</string>
+    <string name="calendar">Racing\ncalendar</string>
+    <string name="refund">Refund list</string>
+    <string name="win5_bt">WIN5</string>
+    <string name="special_race_bt">Special race\nregistered horses</string>
+    <string name="betting_ticket_bt">Betting ticket\nmemorial</string>
+    <string name="app_banner_title">Net betting ticket purchase</string>
+    <string name="app_racecourse_banner">Racecourse/WINS tool</string>
+    <string name="SNS">Official account</string>
+    <string name="umaca">UMACA Smart Linkage</string>
+    <string name="umaca_info">Check/change UMACA Smart Linkage information</string>
+    <string name="title_umaca_register">UMACA Smart Linkage</string>
+    <string name="title_umaca_update">Change UMACA Smart Linkage information</string>
+    <string name="hint_umaca_account">12-digit number on the back of the UMACA card</string>
+    <string name="hint_umaca_birthday">8-digit number registered with UMACA</string>
+    <string name="hint_umaca_password">4-digit number registered with UMACA</string>
+    <string name="password_umaca">UMACA PIN</string>
+    <string name="umaca_forgot_pin">
+        <u>Forgot your UMACA PIN?</u>
+    </string>
+    <string name="umaca_lost_card">
+        <u>Lost your UMACA card?</u>
+    </string>
+    <string name="umaca_local_device">*The information for UMACA Smart Linkage is saved on the device you are currently using. If you log in with another device or change models, please register on the new device you will be using.
+    </string>
+    <string name="umaca_account_number">UMACA card number</string>
+    <string name="space_error">Email address contains blank characters.</string>
+    <string name="double_byte_char_error">Email address contains full-width characters.</string>
+    <string name="format_email_incorrect">Incorrect email address format.</string>
+    <string name="later">Later</string>
+    <string name="title_version_upgrade">test App Update</string>
+    <string name="content_version_upgrade">The latest version of the app is available. Please update to the latest version on Google Play.</string>
+    <string name="button_forced_upgrade">Update now</string>
+    <string name="contact_test">It may take a few minutes to receive the email.\nPossible reasons for not receiving the verification code include:\n\n(1) Cannot receive emails from "@localhost"\n(2) Incorrect email address entered\n(3) Sorted into the spam folder\n\nIn case of (1), please change your email reception settings so that you can receive emails from "@localhost".</string>
+    <string name="contact_test_email_success_screen">It may take a few minutes to receive the email.\nPossible reasons for not receiving the email include:\n\n(1) Cannot receive emails from "@localhost"\n(2) Incorrect email address entered\n(3) Sorted into the spam folder\n\nIn case of (1), please change your email reception settings so that you can receive emails from "@localhost".</string>
+    <string name="invalid_password_text">The username or password you entered is incorrect.</string>
+    <string name="ticket_delete_confirmation">It cannot be restored once deleted.\nDo you want to delete it?</string>
+    <string name="priority_display_settings">Check/change priority display settings</string>
+    <string name="security_settings">Security settings</string>
+    <string name="priority_settings_change">Check/change priority display settings</string>
+    <string name="priority_east_main_course">East main course</string>
+    <string name="priority_west_home_course">West main course</string>
+    <string name="priority_game_3">Third course</string>
+    <string name="priority_settings_text">The race information venue tab of the test app will give priority to the racecourse set here.\nIf there is no race at the set racecourse, priority will be given in the order of 1) East main course > 2) West main course > 3) Third course.\n\n\nEast main course: Blue racecourse in race information\nWest main course: Green racecourse in race information\nThird course: Purple racecourse in race information\n\n\n*This setting is saved on the device you are currently using. If you log in with another device or change models, please set it on the new device you will be using.
+</string>
+    <string name="security_settings_title">Check/change security settings</string>
+    <string name="security_enhanced">Enhanced security</string>
+    <string name="security_enhanced_text">When enhanced security is turned on,\n1) Authentication is required when tapping the net voting button and the menu button.\n2) Authentication will also be required when you exit the test app and start it next time.\n*Authentication is possible with biometric authentication.</string>
+    <string name="menu_info_title">Information menu</string>
+    <string name="menu_refund_amount">Refund</string>
+    <string name="menu_race">Race</string>
+    <string name="menu_race_horse">Racehorse</string>
+    <string name="menu_jockey_trainer">Jockey/Trainer</string>
+    <string name="menu_rules">Betting ticket/horse racing rules</string>
+    <string name="menu_facility_info">Facility guide</string>
+    <string name="menu_baba">Track information</string>
+    <string name="menu_featured_race">Featured race</string>
+    <string name="menu_oversea_race">Overseas horse racing</string>
+    <string name="menu_almost_achieved">Records\nabout to be achieved</string>
+    <string name="menu_new_jockey_data">New jockey\ndata</string>
+    <string name="menu_jockey_reading">Jockey\nreading</string>
+    <string name="menu_trainer_reading">Trainer\nreading</string>
+    <string name="menu_horse_reading">Stallion\nreading</string>
+    <string name="menu_ticket_rules">Betting ticket\nrules</string>
+    <string name="menu_win5_explanation">What is WIN5?</string>
+    <string name="menu_wind_info">WINS guide</string>
+    <string name="menu_expand">All</string>
+    <string name="profile_biometric">Security settings (biometric authentication)</string>
+    <string name="enhanced_security_content">When enhanced security is turned on, biometric authentication is required for the following operations and button taps.\n1) When starting the test app\n2) When purchasing betting tickets\n3) Net voting history\n4) UMACA\n5) test app settings\n6) Deleting test app registration (withdrawal)\n*This setting is saved on the device you are currently using. If you log in with another device or change models, please set it on the new device you will be using.</string>
+    <string name="inquire_new_register"><u>Inquiries about new registration</u></string>
+    <string name="login_inquiries"><u>Login inquiries</u></string>
+    <string name="contact_us">Inquiries</string>
+    <string name="modify">Modify</string>
+    <string name="biometric_description_onoff">*If the biometric authentication of the terminal is OFF, it cannot be used even if it is turned ON in the app.</string>
+    <string name="header_send_otp">Send verification code</string>
+    <string name="title_send_otp">We will send you a verification code</string>
+    <string name="content_send_otp">We will send a verification code to your registered email address.</string>
+    <string name="text_phone_change">(<u>For those who have changed models</u>)</string>
+    <string name="text_contact_us_underlined"><u>Inquiries</u></string>
+    <string name="text_forgot_password_underlined">(<u>Forgot your password?</u>)</string>
+    <string name="text_check_email">Please check the email sent to you and enter the verification code.</string>
+    <string name="text_title_rules">Notes</string>
+    <string name="text_jpn_dot">•</string>
+    <string name="text_rule_1">The refund period for winning horse tickets and return tickets is 60 days.</string>
+    <string name="text_rule_2">Refunds cannot be made with betting ticket images.</string>
+    <string name="text_rule_3">The betting ticket image does not prove the purchase or ownership of your winning horse ticket.</string>
+    <string name="text_rule_4">Betting ticket memorials are not available for winning horse tickets purchased at T-PLACE.</string>
+    <string name="text_rule_5">Betting ticket images are saved on your device. If you change models or uninstall the app, the saved betting ticket images will be lost.</string>
+    <string name="text_rule_6">The number of betting ticket images that can be saved depends on the storage capacity of your device.</string>
+    <string name="text_rule_7">A communication environment is required to create betting ticket images.</string>
+    <string name="text_rule_8">A camera function is required to create betting ticket images.</string>
+    <string name="text_rule_9">Reading a QR code is required to create betting ticket images.</string>
+    <string name="text_rule_10">A winning horse ticket is required to create betting ticket images.</string>
+    <string name="text_rule_11">Installation of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_12">Login to the test app is required to create betting ticket images.</string>
+    <string name="text_rule_13">Agreement to the test app terms of use is required to create betting ticket images.</string>
+    <string name="text_rule_14">Agreement to the test app privacy policy is required to create betting ticket images.</string>
+    <string name="text_rule_15">Agreement to the test app notification settings is required to create betting ticket images.</string>
+    <string name="text_rule_16">Permission to access the camera of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_17">Permission to access the storage of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_18">Permission to access the microphone of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_19">Permission to access the location information of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_20">Permission to access the contacts of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_21">Permission to access the calendar of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_22">Permission to access the sensors of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_23">Permission to access the SMS of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_24">Permission to access the phone of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_25">Permission to access the physical activity of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_26">Permission to access the NFC of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_27">Permission to access the Bluetooth of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_28">Permission to access the Wi-Fi of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_29">Permission to access the USB of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_30">Permission to access the fingerprint authentication of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_31">Permission to access the face authentication of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_32">Permission to access the iris authentication of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_33">Permission to access the voice recognition of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_34">Permission to access the gesture recognition of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_35">Permission to access the heart rate sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_36">Permission to access the body temperature sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_37">Permission to access the blood pressure sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_38">Permission to access the blood glucose sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_39">Permission to access the oxygen saturation sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_40">Permission to access the electrocardiogram sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_41">Permission to access the electroencephalogram sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_42">Permission to access the electromyogram sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_43">Permission to access the galvanic skin response sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_44">Permission to access the body water percentage sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_45">Permission to access the body fat percentage sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_46">Permission to access the skeletal muscle mass sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_47">Permission to access the basal metabolic rate sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_48">Permission to access the body age sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_49">Permission to access the stress level sensor of the test app is required to create betting ticket images.</string>
+    <string name="text_rule_50">Permission to access the sleep stage sensor of the test app is required to create betting ticket images.</string>
+    
+    <!-- Missing string resources added for compilation -->
+    <string name="text_favourite_add_jockey">Add to jockey favorites</string>
+    <string name="text_overlimit_horse_fav">Horse favorites limit exceeded</string>
+    <string name="text_multiple_deletion_fav">Multiple deletion from favorites</string>
+    <string name="button_horse_ranking">Horse ranking</string>
+    <string name="text_search_condition">Search condition</string>
+    <string name="text_miura">Miura</string>
+    <string name="text_ritto">Ritto</string>
+    <string name="text_search_horse_from_2000">Search horses from 2000</string>
+    <string name="jockey_search">Jockey search</string>
+    <string name="text_jockey_search_selection">Jockey search selection</string>
+    <string name="text_ps_char">PS character</string>
+    <string name="text_jockey_search_ps">Jockey search PS</string>
+    <string name="text_over_50_results">Over 50 results</string>
+    <string name="text_recommended_function">Recommended function</string>
+    <string name="text_delete_selected_items_none">Delete selected items (none)</string>
+    <string name="text_notif_horse_info">Horse information notification</string>
+    <string name="notif_special_race_registration_info">Special race registration notification</string>
+    <string name="notif_confirmed_race_condition">Confirmed race condition notification</string>
+    <string name="notif_race_result_info">Race result notification</string>
+    <string name="notif_fav_jockey_info">Favorite jockey information notification</string>
+    <string name="notif_this_week_horse_riding">This week horse riding notification</string>
+    <string name="title_top_ten">Top Ten</string>
+    <string name="text_cumulative">Cumulative</string>
+    <string name="text_weekly">Weekly</string>
+    <string name="text_every_thursday">Every Thursday</string>
+    <string name="verify_code">Verify code</string>
+    <string name="text_retired">Retired</string>
+    <string name="text_grazing">Grazing</string>
+    
+    <!-- Additional missing string resources from Kotlin code compilation errors -->
+    <string name="not_installed_mail_client">Mail client is not installed</string>
+    <string name="text_favourite_remove_jockey">Remove jockey from favorites</string>
+    <string name="text_favourite_add_horse">Add horse to favorites</string>
+    <string name="text_favourite_remove_horse">Remove horse from favorites</string>
+    <string name="text_favourite_remove_jockey_success">Jockey successfully removed from favorites</string>
+    <string name="text_favourite_remove_horse_success">Horse successfully removed from favorites</string>
+    <string name="text_favourite_add_jockey_search_page">Add jockey to favorites from search page</string>
+    <string name="button_favourite_view_jockey_detail">View jockey details</string>
+    <string name="text_favourite_add_horse_search_page">Add horse to favorites from search page</string>
+    <string name="button_favourite_view_horse_detail">View horse details</string>
+    <string name="text_favourite_add_jockey_success">Jockey successfully added to favorites</string>
+    <string name="button_fav_add_jockey_success">Jockey added successfully</string>
+    <string name="text_favourite_add_horse_success">Horse successfully added to favorites</string>
+    <string name="button_fav_add_horse_success">Horse added successfully</string>
+    <string name="text_favourite_view_jockey_detail">View jockey details</string>
+    <string name="text_favourite_view_horse_detail">View horse details</string>
+    <string name="text_overlimit_jockey_fav">Jockey favorites limit exceeded</string>
+    <string name="text_male_horse">Male horse</string>
+    <string name="text_female_horse">Female horse</string>
+    <string name="text_plug_horse">Gelding</string>
+    <string name="text_running">Running</string>
+    <string name="text_retired_jockey">Retired jockey</string>
+    <string name="text_delete_selected_items_horse">Delete selected horses</string>
+    <string name="text_delete_selected_items_jockey">Delete selected jockeys</string>
+    <string name="text_select_all_items">Select all items</string>
+    <string name="text_clear_selected_items">Clear selected items</string>
+    <string name="text_name_horse_search">Horse name search</string>
+    <string name="text_rule_horse_search">Horse search rules</string>
+    <string name="text_search_no_result">No search results</string>
+    <string name="text_name_jockey_search">Jockey name search</string>
+    <string name="text_rule_jockey_search">Jockey search rules</string>
+    <string name="text_select_horse">Select horse</string>
+    <string name="text_oroshi_horse">Retired horse</string>
+    <string name="text_over_30_horse">Over 30 horses</string>
+    <string name="text_select_jockey">Select jockey</string>
+    <string name="text_oroshi_jockey">Retired jockey</string>
+    <string name="text_over_30_jockey">Over 30 jockeys</string>
+    <string name="text_as_of">As of</string>
+    <string name="text_delete_selected_tickets">Delete selected tickets</string>
+</resources>

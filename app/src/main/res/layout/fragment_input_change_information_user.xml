@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFF"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:context=".ui.profile.information_member.InformationMemberFragment">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/llTitle"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@color/grey_background"
+                android:gravity="center"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/input_change_information_user_title"
+                    android:textAlignment="center"
+                    android:textColor="@color/text_primary_color"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/ctContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:paddingVertical="16dp">
+
+                <!--        <TextView-->
+                <!--            android:id="@+id/tvNameKanji"-->
+                <!--            android:layout_width="wrap_content"-->
+                <!--            android:layout_height="wrap_content"-->
+                <!--            android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--            android:layout_marginStart="@dimen/margin_40dp"-->
+                <!--            android:textSize="@dimen/text_size_14sp"-->
+                <!--            android:text="@string/name_kanji"-->
+                <!--            android:textColor="@color/colorPrimary"-->
+                <!--            android:textStyle="bold"-->
+                <!--            app:layout_constraintStart_toStartOf="parent"-->
+                <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+                <!--        <LinearLayout-->
+                <!--            android:id="@+id/lnNameInformation"-->
+                <!--            android:layout_width="match_parent"-->
+                <!--            android:layout_height="wrap_content"-->
+                <!--            android:weightSum="2"-->
+                <!--            android:layout_marginHorizontal="@dimen/margin_40dp"-->
+                <!--            app:layout_constraintEnd_toEndOf="parent"-->
+                <!--            app:layout_constraintStart_toStartOf="parent"-->
+                <!--            app:layout_constraintTop_toBottomOf="@+id/tvNameKanji"-->
+                <!--            android:baselineAligned="false">-->
+
+                <!--            <LinearLayout-->
+                <!--                android:layout_width="0dp"-->
+                <!--                android:layout_height="wrap_content"-->
+                <!--                android:orientation="vertical"-->
+                <!--                android:layout_marginEnd="@dimen/margin_10dp"-->
+                <!--                android:layout_weight="1">-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@+id/tvSurnameInformationMember"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:layout_marginStart="@dimen/padding5"-->
+                <!--                    android:textColor="@color/colorPrimary"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:text="@string/surname" />-->
+
+                <!--                <EditText-->
+                <!--                    android:id="@+id/edSurnameKanji"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/height_default_edit_text"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:layout_marginBottom="@dimen/margin_8dp"-->
+                <!--                    android:padding="@dimen/padding_8dp"-->
+                <!--                    android:layout_marginHorizontal="1dp"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:maxLength="20"-->
+                <!--                    android:background="@drawable/bg_edittext"-->
+                <!--                    android:elevation="3dp"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:hint="〇〇"-->
+                <!--                    android:ems="10"-->
+                <!--                    android:inputType="textPersonName" />-->
+
+                <!--            </LinearLayout>-->
+
+                <!--            <LinearLayout-->
+                <!--                android:layout_width="0dp"-->
+                <!--                android:layout_height="wrap_content"-->
+                <!--                android:orientation="vertical"-->
+                <!--                android:layout_marginEnd="@dimen/margin_10dp"-->
+                <!--                android:layout_weight="1">-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@+id/tvNameInformationMember"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:textColor="@color/colorPrimary"-->
+                <!--                    android:layout_marginStart="@dimen/padding5"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:text="@string/name_information_member" />-->
+
+                <!--                <EditText-->
+                <!--                    android:id="@+id/edNameKanji"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/height_default_edit_text"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:layout_marginBottom="@dimen/margin_8dp"-->
+                <!--                    android:padding="@dimen/padding_8dp"-->
+                <!--                    android:layout_marginHorizontal="1dp"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:background="@drawable/bg_edittext"-->
+                <!--                    android:elevation="3dp"-->
+                <!--                    android:maxLength="20"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:hint="〇〇"-->
+                <!--                    android:textColor="@color/black"-->
+                <!--                    android:ems="10"-->
+                <!--                    android:inputType="textPersonName" />-->
+
+                <!--            </LinearLayout>-->
+
+                <!--        </LinearLayout>-->
+
+                <!--        <TextView-->
+                <!--            android:id="@+id/tvNameFurigana"-->
+                <!--            android:layout_width="wrap_content"-->
+                <!--            android:layout_height="wrap_content"-->
+                <!--            android:layout_marginStart="@dimen/margin_40dp"-->
+                <!--            android:layout_marginTop="@dimen/padding5"-->
+                <!--            android:textSize="@dimen/text_size_14sp"-->
+                <!--            android:text="@string/name_furigana"-->
+                <!--            android:textColor="@color/colorPrimary"-->
+                <!--            android:textStyle="bold"-->
+                <!--            app:layout_constraintStart_toStartOf="parent"-->
+                <!--            app:layout_constraintTop_toBottomOf="@+id/lnNameInformation" />-->
+
+                <!--        <LinearLayout-->
+                <!--            android:id="@+id/lnFurigana"-->
+                <!--            android:layout_width="match_parent"-->
+                <!--            android:layout_height="wrap_content"-->
+                <!--            android:weightSum="2"-->
+                <!--            android:layout_marginHorizontal="@dimen/margin_40dp"-->
+                <!--            app:layout_constraintEnd_toEndOf="parent"-->
+                <!--            app:layout_constraintStart_toStartOf="parent"-->
+                <!--            app:layout_constraintTop_toBottomOf="@+id/tvNameFurigana">-->
+
+                <!--            <LinearLayout-->
+                <!--                android:layout_width="0dp"-->
+                <!--                android:layout_height="wrap_content"-->
+                <!--                android:orientation="vertical"-->
+                <!--                android:layout_marginEnd="@dimen/margin_10dp"-->
+                <!--                android:layout_weight="1">-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@+id/tvSurnameFurigana"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:layout_marginStart="@dimen/padding5"-->
+                <!--                    android:textColor="@color/colorPrimary"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:text="@string/surname_information_member" />-->
+
+                <!--                <EditText-->
+                <!--                    android:id="@+id/edSurnameFurigana"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/height_default_edit_text"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:layout_marginBottom="@dimen/margin_8dp"-->
+                <!--                    android:padding="@dimen/padding_8dp"-->
+                <!--                    android:layout_marginHorizontal="1dp"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:hint="〇〇"-->
+                <!--                    android:maxLength="20"-->
+                <!--                    android:background="@drawable/bg_edittext"-->
+                <!--                    android:elevation="3dp"-->
+                <!--                    android:ems="10"-->
+                <!--                    android:inputType="textPersonName" />-->
+
+                <!--            </LinearLayout>-->
+
+                <!--            <LinearLayout-->
+                <!--                android:layout_width="0dp"-->
+                <!--                android:layout_height="wrap_content"-->
+                <!--                android:orientation="vertical"-->
+                <!--                android:layout_marginEnd="@dimen/margin_10dp"-->
+                <!--                android:layout_weight="1">-->
+
+                <!--                <TextView-->
+                <!--                    android:id="@+id/tvMayInformationMember"-->
+                <!--                    android:layout_width="wrap_content"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:layout_marginStart="@dimen/padding5"-->
+                <!--                    android:textColor="@color/colorPrimary"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:text="@string/may_information_member" />-->
+
+                <!--                <EditText-->
+                <!--                    android:id="@+id/edNameFurigana"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="@dimen/height_default_edit_text"-->
+                <!--                    android:layout_marginTop="@dimen/margin_8dp"-->
+                <!--                    android:layout_marginBottom="@dimen/margin_8dp"-->
+                <!--                    android:padding="@dimen/padding_8dp"-->
+                <!--                    android:layout_marginHorizontal="1dp"-->
+                <!--                    android:textSize="@dimen/text_size_14sp"-->
+                <!--                    android:hint="〇〇"-->
+                <!--                    android:textStyle="bold"-->
+                <!--                    android:maxLength="20"-->
+                <!--                    android:background="@drawable/bg_edittext"-->
+                <!--                    android:elevation="3dp"-->
+                <!--                    android:textColor="@color/black"-->
+                <!--                    android:ems="10"-->
+                <!--                    android:inputType="textPersonName" />-->
+
+                <!--            </LinearLayout>-->
+
+                <!--        </LinearLayout>-->
+
+                <TextView
+                    android:id="@+id/tvDayOrBirth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/padding10"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:text="@string/day_or_birth"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/text_size_14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <Spinner
+                    android:id="@+id/spnYear"
+                    style="@style/SpinnerTheme"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="8dp"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:textAlignment="center"
+                    app:layout_constraintEnd_toStartOf="@id/spnMonth"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvDayOrBirth"
+                    app:layout_constraintWidth_percent="0.35" />
+
+                <Spinner
+                    android:id="@+id/spnMonth"
+                    style="@style/SpinnerTheme"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_marginStart="10dp"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:textAlignment="center"
+                    app:layout_constraintBottom_toBottomOf="@+id/spnYear"
+                    app:layout_constraintEnd_toStartOf="@id/spnDay"
+                    app:layout_constraintStart_toEndOf="@+id/spnYear"
+                    app:layout_constraintTop_toTopOf="@+id/spnYear"
+                    app:layout_constraintWidth_percent="0.22" />
+
+                <Spinner
+                    android:id="@+id/spnDay"
+                    style="@style/SpinnerTheme"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_marginStart="10dp"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:textAlignment="center"
+                    app:layout_constraintBottom_toBottomOf="@+id/spnYear"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/spnMonth"
+                    app:layout_constraintTop_toTopOf="@+id/spnYear"
+                    app:layout_constraintWidth_percent="0.22" />
+
+                <TextView
+                    android:id="@+id/tvPostCodeInformationMember"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/post_code_information_member"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/text_size_14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/spnGenderInformationMember" />
+
+                <com.imt.test.common.ui.EditTextNoAutoFill
+                    android:id="@+id/edPostCodeInformationMember"
+                    style="@style/TextAppearance.AppCompat.Widget.DropDownItem"
+                    android:layout_width="150dp"
+                    android:layout_height="@dimen/height_text_field"
+                    android:layout_marginTop="@dimen/margin_8dp"
+                    android:background="@drawable/bg_textbox"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:ems="10"
+                    android:inputType="number"
+                    android:maxLength="7"
+                    android:padding="@dimen/padding10"
+                    android:textSize="@dimen/text_size_14sp"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/tvPostCodeInformationMember" />
+
+                <TextView
+                    android:id="@+id/tvGenderInformationMember"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/gender"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/text_size_14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/spnYear" />
+
+                <Spinner
+                    android:id="@+id/spnGenderInformationMember"
+                    style="@style/SpinnerTheme"
+                    android:layout_width="150dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="8dp"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:textAlignment="center"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/tvGenderInformationMember" />
+
+
+                <TextView
+                    android:id="@+id/tvProfessionInformationMember"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_16dp"
+                    android:text="@string/job"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/text_size_14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="@+id/spnProfessionInformationMember"
+                    app:layout_constraintTop_toBottomOf="@+id/edPostCodeInformationMember" />
+
+                <Spinner
+                    android:id="@+id/spnProfessionInformationMember"
+                    style="@style/SpinnerTheme"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="8dp"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:textAlignment="center"
+                    app:layout_constraintEnd_toEndOf="@+id/spnDay"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/tvProfessionInformationMember" />
+
+
+                <TextView
+                    android:id="@+id/tvHorseInformationMember"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/margin_16dp"
+                    android:text="@string/horse_racing_start_year_information_member"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/text_size_14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/spnProfessionInformationMember" />
+
+
+                <Spinner
+                    android:id="@+id/spnHorseInformationMember"
+                    style="@style/SpinnerTheme"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="8dp"
+                    android:elevation="@dimen/elevation_text_field"
+                    android:textAlignment="center"
+                    app:layout_constraintEnd_toEndOf="@+id/spnDay"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/tvHorseInformationMember" />
+
+
+                <Button
+                    android:id="@+id/btnNextInformationMember"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_marginTop="@dimen/margin_16dp"
+                    android:backgroundTint="@color/button_disable"
+                    android:enabled="false"
+                    android:gravity="center"
+                    android:text="@string/preserve"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_size_14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="@+id/spnDay"
+                    app:layout_constraintHorizontal_bias="1.0"
+                    app:layout_constraintStart_toStartOf="@+id/spnYear"
+                    app:layout_constraintTop_toBottomOf="@+id/spnHorseInformationMember" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator_updateUserInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:trackCornerRadius="2dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

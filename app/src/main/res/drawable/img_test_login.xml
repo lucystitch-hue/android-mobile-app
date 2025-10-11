@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Generic login icon -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M20,20 L100,20 C105,20 110,25 110,30 L110,50 C110,55 105,60 100,60 L20,60 C15,60 10,55 10,50 L10,30 C10,25 15,20 20,20 Z" />
+    
+    <!-- User icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,30 C45,30 50,35 50,40 C50,45 45,50 40,50 C35,50 30,45 30,40 C30,35 35,30 40,30 Z" />
+    
+    <!-- Login arrow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,35 L85,40 L70,45 Z M60,38 L80,38 L80,42 L60,42 Z" />
+    
+</vector>

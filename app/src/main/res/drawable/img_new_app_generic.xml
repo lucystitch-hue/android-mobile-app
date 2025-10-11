@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="300dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    
+    <!-- Background gradient -->
+    <path
+        android:pathData="M0,0 L400,0 L400,300 L0,300 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="0"
+                android:endY="300"
+                android:type="linear">
+                <item
+                    android:color="#81C784"
+                    android:offset="0.0" />
+                <item
+                    android:color="#388E3C"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Phone mockup -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M150,50 L250,50 C260,50 270,60 270,70 L270,230 C270,240 260,250 250,250 L150,250 C140,250 130,240 130,230 L130,70 C130,60 140,50 150,50 Z" />
+    
+    <!-- Screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M145,70 L255,70 L255,230 L145,230 Z" />
+    
+    <!-- App interface mockup -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M145,70 L255,70 L255,100 L145,100 Z" />
+    
+    <!-- Horse racing content -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M160,120 C165,117 170,120 172,125 L174,123 C176,120 178,122 180,125 L182,127 C184,129 186,131 186,135 L186,142 C186,144 184,146 182,146 L180,146 C178,146 176,144 176,142 L176,138 L174,140 C172,142 170,140 170,138 L168,136 C166,134 164,132 162,130 Z" />
+    
+    <!-- Racing track -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M155,160 L245,160 C248,160 250,162 250,165 C250,168 248,170 245,170 L155,170 C152,170 150,168 150,165 C150,162 152,160 155,160 Z" />
+    
+    <!-- Text: NEW APP -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,100 L50,130 M50,100 L70,130 M70,100 L70,130 M80,100 L80,130 M80,115 L95,100 M95,115 L80,115 M105,100 L105,130 M110,100 L110,130 M110,115 L120,130 M120,100 L120,115 M130,100 L130,130 M135,100 C140,100 142,102 142,107 C142,112 140,110 135,110 L133,110 L133,100 M150,100 C155,100 157,102 157,107 C157,112 155,110 150,110 L148,110 L148,100"
+        android:strokeWidth="2" />
+    
+    <!-- Additional decorative elements -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M300,80 C305,80 310,85 310,90 C310,95 305,100 300,100 C295,100 290,95 290,90 C290,85 295,80 300,80 Z M320,120 C325,120 330,125 330,130 C330,135 325,140 320,140 C315,140 310,135 310,130 C310,125 315,120 320,120 Z M290,160 C295,160 300,165 300,170 C300,175 295,180 290,180 C285,180 280,175 280,170 C280,165 285,160 290,160 Z" />
+        
+</vector>

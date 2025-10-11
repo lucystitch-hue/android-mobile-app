@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+    
+    <!-- Race track oval -->
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M60,10 C90,10 110,25 110,40 C110,55 90,70 60,70 C30,70 10,55 10,40 C10,25 30,10 60,10 Z" />
+    
+    <!-- Inner track -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,20 C80,20 95,30 95,40 C95,50 80,60 60,60 C40,60 25,50 25,40 C25,30 40,20 60,20 Z" />
+    
+    <!-- Track lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,25 C75,25 87,32 87,40 C87,48 75,55 60,55 C45,55 33,48 33,40 C33,32 45,25 60,25 Z" />
+    
+    <!-- Racing horses -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M45,35 Q50,32 55,35 Q57,38 55,40 L58,42 Q60,45 58,47 L55,50 Q52,52 50,50 L48,47 Q46,45 48,42 L45,40 Q43,38 45,35 Z" />
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M65,38 Q70,35 75,38 Q77,41 75,43 L78,45 Q80,48 78,50 L75,53 Q72,55 70,53 L68,50 Q66,48 68,45 L65,43 Q63,41 65,38 Z" />
+    
+    <!-- Finish line -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,35 L35,35 L35,45 L30,45 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M30,35 L32,35 L32,37 L30,37 Z M32,37 L34,37 L34,39 L32,39 Z M30,39 L32,39 L32,41 L30,41 Z M32,41 L34,41 L34,43 L32,43 Z M30,43 L32,43 L32,45 L30,45 Z" />
+    
+</vector>

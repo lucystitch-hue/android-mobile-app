@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="200dp"
+    android:viewportWidth="300"
+    android:viewportHeight="200">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M20,20 L280,20 C285,20 290,25 290,30 L290,170 C290,175 285,180 280,180 L20,180 C15,180 10,175 10,170 L10,30 C10,25 15,20 20,20 Z" />
+    
+    <!-- Header -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M20,30 L280,30 L280,60 L20,60 Z" />
+    
+    <!-- Login icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,40 C45,40 50,45 50,50 C50,55 45,60 40,60 C35,60 30,55 30,50 C30,45 35,40 40,40 Z" />
+    
+    <!-- Text: TEST LOGIN -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,42 L80,42 M75,37 L75,47 M85,37 L85,47 M85,42 L90,39 M90,45 L85,42 M95,37 C100,37 102,39 102,44 C102,49 100,47 95,47 L93,47 L93,37 M105,37 L105,47 M105,42 L110,42 M110,37 L110,47 M120,37 L120,47 M125,37 L125,47 M125,42 L130,39 M130,45 L125,42 M135,37 C140,37 142,39 142,44 C142,49 140,47 135,47 L133,47 L133,37 M145,37 L145,47 M150,37 L150,47 M150,42 L155,42 M155,37 L155,47 M160,37 L160,47 M165,37 L165,47 M165,42 L170,42 M170,37 L170,47"
+        android:strokeWidth="1" />
+    
+    <!-- Login form mockup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,80 L250,80 C255,80 260,85 260,90 L260,120 C260,125 255,130 250,130 L50,130 C45,130 40,125 40,120 L40,90 C40,85 45,80 50,80 Z" />
+    
+    <!-- Form fields -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M60,95 L240,95 L240,100 L60,100 Z M60,110 L240,110 L240,115 L60,115 Z" />
+    
+    <!-- Login button -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M100,140 L200,140 C205,140 210,145 210,150 C210,155 205,160 200,160 L100,160 C95,160 90,155 90,150 C90,145 95,140 100,140 Z" />
+    
+    <!-- Button text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M130,147 L130,153 M130,150 L135,147 M135,153 L130,150 M140,147 C145,147 147,149 147,152 C147,157 145,155 140,155 L138,155 L138,147 M150,147 L150,153 M155,147 L155,153 M155,150 L160,150 M160,147 L160,153 M165,147 L165,153 M170,147 L170,153 M170,150 L175,150 M175,147 L175,153"
+        android:strokeWidth="1" />
+        
+</vector>
